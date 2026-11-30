@@ -18,9 +18,9 @@ Run the Overpass query at [`research/overpass/duitama-sogamoso-bus-routes.overpa
 
 1. Execute the query.
 2. Export **raw OSM JSON** (not GeoJSON), retaining relation member order and tags.
-3. Save the result locally as `osm/duitama-sogamoso-bus-routes.json` for analysis.
+3. Save the result as `osm/duitama-sogamoso-bus-routes.json`. The 2026-11-20 snapshot used for the current research is committed at that path; see [`research/input-files.md`](research/input-files.md) for hashes and provenance.
 4. Apply the urban scope before generation. Keep regional relations in the research register, not in the published feed.
-5. Compare the 52 Duitama OSM relations against the historical GitLab GTFS and inspect Sogamoso route directions/stops.
+5. Compare the 52 Duitama OSM relations against the historical GitLab GTFS ([`historical/duitama-gtfs-gitlab-2021-12-30.zip`](historical/duitama-gtfs-gitlab-2021-12-30.zip)) and inspect Sogamoso route directions/stops.
 6. Configure [Trufi GTFS Builder](https://github.com/trufi-association/trufi-gtfs-builder), generate a candidate, then run MobilityData GTFS Validator.
 
 **Data provenance and licensing:** OSM-derived output must retain OpenStreetMap contributors' attribution and comply with ODbL 1.0. OSM tags such as `interval` and `opening_hours` are provisional until verified; route presence is not proof of current operation.

@@ -2,8 +2,8 @@
 
 ## Sources and methodology
 
-- User-uploaded historical GitLab `gtfs (1).zip` containing 52 routes, 52 trips, 52 shapes, 1,227 stops and 3,255 stop_times.
-- User-uploaded raw Overpass `export (6).json` with `timestamp_osm_base=2026-11-20T04:10:53Z`.
+- User-uploaded historical GitLab `gtfs (1).zip` (committed as [`historical/duitama-gtfs-gitlab-2021-12-30.zip`](../historical/duitama-gtfs-gitlab-2021-12-30.zip)) containing 52 routes, 52 trips, 52 shapes, 1,227 stops and 3,255 stop_times.
+- User-uploaded raw Overpass `export (6).json` (committed as [`osm/duitama-sogamoso-bus-routes.json`](../osm/duitama-sogamoso-bus-routes.json)) with `timestamp_osm_base=2026-11-20T04:10:53Z`.
 - Match **historical `routes.route_id` exactly to OSM relation numeric ID**, not the short-name or OSM `ref`. Compare graph of relation member ways, node distances and historical stops, and calculate total polyline lengths and topology-gaps.
 - The calculated stop-to-route distances and sampled geometry distances use **nearest OSM nodes**, not true perpendicular distance to a road segment; treat ~100m warnings as candidates for examination, not proof of route detour.
 
