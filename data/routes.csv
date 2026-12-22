@@ -1,0 +1,47 @@
+route_id,agency_id,short_name,name,color
+d-a1,tundama,A1,Juan Grande - Once de Mayo,01186D
+d-a2,tundama,A2,Juan Grande - Once de Mayo,01186D
+d-a3,tundama,A3,Cerro Pino - San Luis,01186D
+d-a4,tundama,A4,Cerro Pino - Tocogua,01186D
+d-a5,tundama,A5,Villa del Prado - El Progreso,01186D
+d-a6,tundama,A6,Santa Lucía - La Trinidad,01186D
+d-a7,tundama,A7,Cerro Pino - San Antonio Norte,01186D
+d-a8,tundama,A8,Cerro Pino - Postobón,01186D
+d-a9,tundama,A9,Cerro Pino - Terminal de Transportes,01186D
+d-a10,tundama,A10,Ciudadela Industrial - Barrio Colombia,01186D
+d-a11,tundama,A11,Terminal Antiguo - La Trinidad,01186D
+d-a12,tundama,A12,Higueras - San Pedro,01186D
+d-a13,tundama,A13,Cerro Pino - La Frontera,01186D
+d-b1,cootraheroes,B1,La Esperanza - Colegio San Diego,17B1F1
+d-b2,cootraheroes,B2,Pueblito Boyacense - San Cayetano,17B1F1
+d-b3,cootraheroes,B3,Villa Korina - Centro,17B1F1
+d-b4,cootraheroes,B4,Villas del Mundial - Colegio Seminario,17B1F1
+d-b5,cootraheroes,B5,El Recreo - Juan Grande,17B1F1
+d-b6,cootraheroes,B6,Simón Bolívar - La Gruta,17B1F1
+d-b7,cootraheroes,B7,Colegio Seminario - Urbanización Paraíso,17B1F1
+d-c1,tures,C1,Ciudadela Industrial - El Cargua,E5A729
+d-c2,tures,C2,La Esperanza - Siratá,E5A729
+d-c3,tures,C3,Primero de Mayo - Ciudadela Industrial,E5A729
+d-c5,tures,C5,Juan Grande - San Pedro,E5A729
+d-c7,tures,C7,San Luis - Juan Grande,E5A729
+d-c8,tures,C8,Guadalupe - San Antonio Norte,E5A729
+s-1fs,sugamuxi,1FS,Sugamuxi - Gustavo Jiménez - Argos,43BCCD
+s-2fs,sugamuxi,2FS,Sugamuxi - Magdalena,43BCCD
+s-3fs,sugamuxi,3FS,Toscana - Argos,43BCCD
+s-1tl,translago,1TL,UPTC - Parque Laguito,4656E3
+s-2tl,translago,2TL,Pinares de San Luis - UPTC,4656E3
+s-3tl,translago,3TL,Coservicios - La Playita,4656E3
+s-4tl,translago,4TL,Caleras - Reforma,4656E3
+s-5tl,translago,5TL,Barrio Oriente - Pinares de San Luis,4656E3
+s-1c,cootradelsol,1C,Reforma - Pradera - Asodea,944971
+s-2c,cootradelsol,2C,Magdalena - Liberia,944971
+s-3c,cootradelsol,3C,Callejuelas - Parque Laguito,944971
+s-4c,cootradelsol,4C,Coservicios - Gustavo Jiménez - La Ramada,944971
+s-2ta,transavella,2TA,Prado Norte - Vallado - Aposentos,E82C4B
+s-3ta,transavella,3TA,Villa del Sol - La Ramada,E82C4B
+s-4ta,transavella,4TA,Prado Norte - Siatame,E82C4B
+s-6ta,transavella,6TA,Coservicios - La Tolva,E82C4B
+s-4fs,sugamuxi,4FS,Puente Pesca - Cementerio,43BCCD
+s-1ta,transavella,1TA,Villa del Sol - La Tolva,E82C4B
+s-5ta,transavella,5TA,Plaza de Mercado - Morcá,E82C4B
+s-5c,cootradelsol,5C,Puente Pesca - Límites Aquitania,944971

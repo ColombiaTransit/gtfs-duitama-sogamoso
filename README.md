@@ -1,52 +1,38 @@
-# GTFS Duitama–Sogamoso (Colombia)
+# GTFS Duitama and Sogamoso
 
-Open-source research and reproducible GTFS preparation for **urban bus services only** in Duitama and Sogamoso, Boyacá.
+GTFS feed for the city buses of Duitama and Sogamoso, Boyacá, Colombia.
 
-## Current scope (2026-11-20)
+**Download:** https://github.com/ColombiaTransit/gtfs-duitama-sogamoso/releases/latest/download/gtfs-duitama-sogamoso.zip
 
-The uploaded Overpass export contains **105 bus route relations**. Based on their literal OSM `network` tags, **82** are in scope:
+This feed is unofficial. All stops and passing times are estimates. The [release notes](https://github.com/ColombiaTransit/gtfs-duitama-sogamoso/releases/latest) list all assumptions.
 
-- **Duitama: 52 route relations** — 49 with `network=Urbano Duitama` plus 3 with `network=Servicio de Transporte Urbano Duitama`. Operators: Tundama 26, Cootraheroes 14, Tures 12.
-- **Sogamoso: 30 route relations** — `network=Urbano Sogamoso`. Operators: TransLago 9, TransAvella 8, Cootradelsol 7, Flota Sugamuxi 6.
-- **Deferred: 23 relations** — 9 `Interurbano Boyacá`, 1 `Transporte Intermunicipal Boyacá`, and 13 lacking a `network` tag. These are **not** included in urban GTFS generation, even when they traverse one or both cities.
+| City | Routes | Source of the routes | Hours and headways |
+|---|---|---|---|
+| Sogamoso | 20 | Resolución 0541 of 2024 of INTRASOG | From the same decision |
+| Duitama | 26 | OpenStreetMap | Mostly estimated |
 
-See [`research/scope.md`](research/scope.md) for inclusion/exclusion rules. This scope can be revised only upon explicit new evidence or a deliberate project decision. `route_master` relations are not counted as GTFS routes.
+## Building and releasing
 
-## Research phase: OSM inventory
-
-Run the Overpass query at [`research/overpass/duitama-sogamoso-bus-routes.overpassql`](research/overpass/duitama-sogamoso-bus-routes.overpassql) in [Overpass Turbo](https://overpass-turbo.eu/).
-
-1. Execute the query.
-2. Export **raw OSM JSON** (not GeoJSON), retaining relation member order and tags.
-3. Save the result as `osm/duitama-sogamoso-bus-routes.json`. The 2026-11-20 snapshot used for the current research is committed at that path; see [`research/input-files.md`](research/input-files.md) for hashes and provenance.
-4. Apply the urban scope before generation. Keep regional relations in the research register, not in the published feed.
-5. Compare the 52 Duitama OSM relations against the historical GitLab GTFS ([`historical/duitama-gtfs-gitlab-2021-12-30.zip`](historical/duitama-gtfs-gitlab-2021-12-30.zip)) and inspect Sogamoso route directions/stops.
-6. Configure [Trufi GTFS Builder](https://github.com/trufi-association/trufi-gtfs-builder), generate a candidate, then run MobilityData GTFS Validator.
-
-**Data provenance and licensing:** OSM-derived output must retain OpenStreetMap contributors' attribution and comply with ODbL 1.0. OSM tags such as `interval` and `opening_hours` are provisional until verified; route presence is not proof of current operation.
-
-
-## Sogamoso INTRASOG crosswalk (20 November 2026)
-
-The signed [INTRASOG Resolución 0541-2024](https://www.intrasog.gov.co/wp-content/uploads/2024/03/RESOLUCION-0541.pdf) regulates **20** routes (four operators); the OSM snapshot contains **30** urban route relations.
-
-- [Legal route details, service windows and headways](research/intrasog-0541-2024-routes.csv)
-- [Legal-to-OSM candidate crosswalk](research/intrasog-0541-osm-crosswalk-2026-11-20.csv) — 6 strong, 5 partial, 4 partial-conflict, 4 weak, 1 missing/held
-- [Eleven OSM relations not assigned to a legal route](research/sogamoso-osm-unassigned-2026-11-20.csv)
-- [Geometry and discontinuity analysis](research/sogamoso-crosswalk-findings-2026-11-20.md)
-- [Reproducible OSM geometry inventory script](scripts/osm_route_length_inventory.py)
-
-**Do not automatically publish the 20 legal schedules against unverified legacy OSM shapes.** Three existing urban relations have large ordered member-way gaps: LAGO-5, AVELLA-5 and AVELLA-6. Legal route 5C to Límites Aquitania is on an explicit scope hold because the current project excludes intercity services.
-
-To reproduce the way lengths and topological screening from a fresh raw Overpass export:
-
-```bash
-python scripts/osm_route_length_inventory.py path/to/export.json > urban-route-metrics.csv
+```sh
+pip install 'holidays>=0.60,<1'
+python scripts/build_gtfs.py
 ```
 
-## Duitama historic-feed audit (20 November 2026)
+This writes `build/gtfs-duitama-sogamoso.zip` from the tables in `data/`. The calendar covers three months from the build date; use `--start` for another date. [PROVENANCE.md](data/PROVENANCE.md) describes every table and how it was made.
 
-- [Historical GTFS vs OSM geometry, stops and legal sources](research/duitama-gtfs-osm-audit-2026-11-20.md)
-- All 52 historic GTFS route IDs were found unchanged in the current OSM export; do **not** infer operation/validity solely from this match.
-- Four route variants (B7 `6594055`, A12 `6585999`, C3 `6594071` and `6594078`) have gaps in ordered OSM way members requiring targeted review.
-- Municipality's **Resolución 3641-2003**, cited in a 2024 court case, is now a priority legal schedule source; keep published individual route windows separate from the historical feed's placeholder five-minute frequencies and OSM's uniform fifteen-minute tags.
+*Build and validate GTFS* does the same with tests and the MobilityData validator. *Release GTFS* publishes the feed when the data or scripts change on `main`, and every month to extend the calendar. The download address stays the same.
+
+## Research
+
+- [Values in the decision for Sogamoso](research/intrasog-0541-2024-routes.csv), with an [analysis](research/intrasog-0541-2024-analysis.md) and a [search for later decisions](research/intrasog-0541-followup-status.md)
+- [Search for the Duitama decision of 2003](research/duitama-resolution-3641-search-2026-11-20.md), and a [comparison of the older Duitama feed with OpenStreetMap](research/duitama-gtfs-osm-audit-2026-11-20.md)
+- [Operators](research/operator-websites-2026-11-20.md)
+
+The notes mention scripts and data that are no longer in the repository. They are in the history, up to commit `fcae347`.
+
+## Next steps
+
+- Ask the city of Duitama for Resolución 3641 of 2003 with its annexes, and follow the study for a new network.
+- Find CEMNAL and San José de Bolívar for route 3TA in Sogamoso, and the missing kilometres of 1TA, 2TA, 4TL and 3FS.
+- Check on the street whether Sogamoso runs the routes of 2024.
+- Decide on the extension to Pantano de Vargas.

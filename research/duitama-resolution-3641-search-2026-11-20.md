@@ -18,10 +18,10 @@ https://publicacionesprocesales.ramajudicial.gov.co/documents/6098902/7631478/Se
 The judgment reproduces an official response dated **2024-05-22**, office reference `STT-1060 0193-2024`, from Duitama's Secretaría de Tránsito y Transporte. It explicitly refers to Resolución 3641 and quotes route itineraries and timing data for A7, A12, C5 and C8 around pages 6–7 of the court PDF.
 
 Extraction indicates:
-- A12 Transtundama: frequency 9 minutes; operating window 05:30–20:00
+- A7 Transtundama: frequency 9 minutes; operating window 05:30–20:00 (corrected on 2026-12-22)
+- A12 Transtundama: frequency 10 minutes; operating window 05:30–20:00 (corrected on 2026-12-22, was 9)
 - C5 TURES: frequency 6 minutes; operating window 05:30–20:00
 - C8 TURES: text following C5 also mentions frequency 6 minutes and 05:30–20:00, but page/heading alignment should be visually checked before route-level publication.
-- A7 Transtundama: itinerary present; exact frequency/window not securely assigned from parsed text.
 
 **Technical access limit:** indexed PDF text was available, but direct web screenshot returned HTTP 403 Forbidden. No claim of viewing page layout is made.
 
