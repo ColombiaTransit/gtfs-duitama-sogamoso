@@ -1,0 +1,1040 @@
+stop_id,stop_name,lat,lon,source
+e-avenida-camilo-torres-con-calle-20-1,Avenida Camilo Torres con Calle 20,5.818227,-73.023057,estimated
+e-avenida-camilo-torres-con-carrera-26-2,Avenida Camilo Torres con Carrera 26,5.822813,-73.026372,estimated
+e-avenida-camilo-torres-con-carrera-27-1,Avenida Camilo Torres con Carrera 27,5.822041,-73.025651,estimated
+e-avenida-camilo-torres-con-carrera-28-1,Avenida Camilo Torres con Carrera 28,5.821838,-73.025720,estimated
+e-avenida-camilo-torres-con-carrera-30-1,Avenida Camilo Torres con Carrera 30,5.820533,-73.024514,estimated
+e-avenida-camilo-torres-con-carrera-30-2,Avenida Camilo Torres con Carrera 30,5.820647,-73.024817,estimated
+e-avenida-camilo-torres-con-carrera-32-1,Avenida Camilo Torres con Carrera 32,5.819340,-73.023869,estimated
+e-avenida-camilo-torres-con-carrera-33-1,Avenida Camilo Torres con Carrera 33,5.818591,-73.023145,estimated
+e-avenida-camilo-torres-con-carrera-34-1,Avenida Camilo Torres con Carrera 34,5.816894,-73.020870,estimated
+e-avenida-camilo-torres-con-carrera-34-2,Avenida Camilo Torres con Carrera 34,5.817362,-73.021680,estimated
+e-avenida-camilo-torres-con-carrera-34-3,Avenida Camilo Torres con Carrera 34,5.817050,-73.020776,estimated
+e-avenida-camilo-torres-con-carrera-37-1,Avenida Camilo Torres con Carrera 37,5.815410,-73.019139,estimated
+e-avenida-camilo-torres-con-carrera-37-2,Avenida Camilo Torres con Carrera 37,5.815259,-73.018853,estimated
+e-avenida-camilo-torres-con-carrera-37a-1,Avenida Camilo Torres con Carrera 37A,5.814229,-73.018281,estimated
+e-avenida-camilo-torres-con-carrera-39-1,Avenida Camilo Torres con Carrera 39,5.813050,-73.017829,estimated
+e-avenida-camilo-torres-con-carrera-39-2,Avenida Camilo Torres con Carrera 39,5.812898,-73.017554,estimated
+e-avenida-camilo-torres-con-carrera-40-1,Avenida Camilo Torres con Carrera 40,5.811649,-73.016882,estimated
+e-avenida-camilo-torres-con-carrera-40-2,Avenida Camilo Torres con Carrera 40,5.811334,-73.016903,estimated
+e-avenida-camilo-torres-con-carrera-40-3,Avenida Camilo Torres con Carrera 40,5.811158,-73.016613,estimated
+e-avenida-camilo-torres-con-rotonda-san-jose-1,Avenida Camilo Torres con Rotonda San José,5.823697,-73.026864,estimated
+e-avenida-camilo-torres-con-transversal-20-1,Avenida Camilo Torres con Transversal 20,5.816682,-73.019888,estimated
+e-avenida-circunvalar-con-calle-1-oeste-2,Avenida Circunvalar con Calle 1 Oeste,5.808406,-73.033899,estimated
+e-avenida-circunvalar-con-calle-10-2,Avenida Circunvalar con Calle 10,5.815240,-73.030566,estimated
+e-avenida-circunvalar-con-calle-11-1,Avenida Circunvalar con Calle 11,5.829838,-73.038933,estimated
+e-avenida-circunvalar-con-calle-12-1,Avenida Circunvalar con Calle 12,5.815773,-73.030163,estimated
+e-avenida-circunvalar-con-calle-14-1,Avenida Circunvalar con Calle 14,5.832184,-73.037730,estimated
+e-avenida-circunvalar-con-calle-14-2,Avenida Circunvalar con Calle 14,5.817820,-73.029548,estimated
+e-avenida-circunvalar-con-calle-15-1,Avenida Circunvalar con Calle 15,5.832837,-73.037211,estimated
+e-avenida-circunvalar-con-calle-15-2,Avenida Circunvalar con Calle 15,5.832508,-73.037302,estimated
+e-avenida-circunvalar-con-calle-15-3,Avenida Circunvalar con Calle 15,5.818490,-73.029112,estimated
+e-avenida-circunvalar-con-calle-16-1,Avenida Circunvalar con Calle 16,5.833386,-73.036481,estimated
+e-avenida-circunvalar-con-calle-16-2,Avenida Circunvalar con Calle 16,5.819479,-73.028801,estimated
+e-avenida-circunvalar-con-calle-17-1,Avenida Circunvalar con Calle 17,5.833795,-73.035779,estimated
+e-avenida-circunvalar-con-calle-17a-1,Avenida Circunvalar con Calle 17A,5.833886,-73.035266,estimated
+e-avenida-circunvalar-con-calle-17a-2,Avenida Circunvalar con Calle 17A,5.834190,-73.035101,estimated
+e-avenida-circunvalar-con-calle-17c-1,Avenida Circunvalar con Calle 17C,5.834479,-73.034600,estimated
+e-avenida-circunvalar-con-calle-18-1,Avenida Circunvalar con Calle 18,5.834855,-73.033927,estimated
+e-avenida-circunvalar-con-calle-19-1,Avenida Circunvalar con Calle 19,5.834962,-73.033350,estimated
+e-avenida-circunvalar-con-calle-19-2,Avenida Circunvalar con Calle 19,5.835246,-73.033199,estimated
+e-avenida-circunvalar-con-calle-19-3,Avenida Circunvalar con Calle 19,5.822444,-73.027722,estimated
+e-avenida-circunvalar-con-calle-19b-1,Avenida Circunvalar con Calle 19B,5.835499,-73.032489,estimated
+e-avenida-circunvalar-con-calle-1a-oeste-1,Avenida Circunvalar con Calle 1A Oeste,5.807820,-73.034446,estimated
+e-avenida-circunvalar-con-calle-2-oeste-1,Avenida Circunvalar con Calle 2 Oeste,5.806846,-73.036148,estimated
+e-avenida-circunvalar-con-calle-20-1,Avenida Circunvalar con Calle 20,5.835319,-73.032104,estimated
+e-avenida-circunvalar-con-calle-25-1,Avenida Circunvalar con Calle 25,5.830131,-73.024616,estimated
+e-avenida-circunvalar-con-calle-27-1,Avenida Circunvalar con Calle 27,5.831217,-73.024176,estimated
+e-avenida-circunvalar-con-calle-4a-oeste-1,Avenida Circunvalar con Calle 4A Oeste,5.805745,-73.037817,estimated
+e-avenida-circunvalar-con-calle-8-1,Avenida Circunvalar con Calle 8,5.826659,-73.042588,estimated
+e-avenida-circunvalar-con-calle-9a-1,Avenida Circunvalar con Calle 9A,5.827756,-73.039781,estimated
+e-avenida-circunvalar-con-calle-9a-2,Avenida Circunvalar con Calle 9A,5.828004,-73.039831,estimated
+e-avenida-circunvalar-con-calle-9c-1,Avenida Circunvalar con Calle 9C,5.814289,-73.030942,estimated
+e-avenida-circunvalar-con-calle-9c-2,Avenida Circunvalar con Calle 9C,5.813972,-73.030869,estimated
+e-avenida-circunvalar-con-carrera-10-1,Avenida Circunvalar con Carrera 10,5.830411,-73.038484,estimated
+e-avenida-circunvalar-con-carrera-10-2,Avenida Circunvalar con Carrera 10,5.830724,-73.038503,estimated
+e-avenida-circunvalar-con-carrera-11-1,Avenida Circunvalar con Carrera 11,5.826931,-73.041904,estimated
+e-avenida-circunvalar-con-carrera-11-2,Avenida Circunvalar con Carrera 11,5.833582,-73.031643,estimated
+e-avenida-circunvalar-con-carrera-11a-1,Avenida Circunvalar con Carrera 11A,5.826744,-73.041467,estimated
+e-avenida-circunvalar-con-carrera-17-1,Avenida Circunvalar con Carrera 17 (Salud del Tundama),5.833461,-73.025383,estimated
+e-avenida-circunvalar-con-carrera-17a-1,Avenida Circunvalar con Carrera 17A,5.832286,-73.024731,estimated
+e-avenida-circunvalar-con-carrera-18-1,Avenida Circunvalar con Carrera 18,5.829087,-73.025037,estimated
+e-avenida-circunvalar-con-carrera-18-2,Avenida Circunvalar con Carrera 18,5.828770,-73.024986,estimated
+e-avenida-circunvalar-con-carrera-22-1,Avenida Circunvalar con Carrera 22,5.825710,-73.026226,estimated
+e-avenida-circunvalar-con-carrera-23-1,Avenida Circunvalar con Carrera 23,5.824802,-73.026589,estimated
+e-avenida-circunvalar-con-carrera-25-1,Avenida Circunvalar con Carrera 25,5.821879,-73.028185,estimated
+e-avenida-circunvalar-con-carrera-25-2,Avenida Circunvalar con Carrera 25,5.821136,-73.028310,estimated
+e-avenida-circunvalar-con-carrera-26-1,Avenida Circunvalar con Carrera 26,5.820120,-73.028797,estimated
+e-avenida-circunvalar-con-carrera-27-1,Avenida Circunvalar con Carrera 27,5.831020,-73.024076,estimated
+e-avenida-circunvalar-con-carrera-28c-1,Avenida Circunvalar con Carrera 28C,5.806310,-73.036667,estimated
+e-avenida-circunvalar-con-carrera-42-2,Avenida Circunvalar con Carrera 42,5.804545,-73.039604,estimated
+e-avenida-circunvalar-con-diagonal-16-1,Avenida Circunvalar con Diagonal 16,5.833870,-73.029655,estimated
+e-avenida-circunvalar-con-diagonal-16-2,Avenida Circunvalar con Diagonal 16,5.833569,-73.029905,estimated
+e-avenida-circunvalar-con-diagonal-16-3,Avenida Circunvalar con Diagonal 16,5.833651,-73.029752,estimated
+e-avenida-circunvalar-con-rotonda-san-jose-2,Avenida Circunvalar con Rotonda San José,5.823603,-73.027158,estimated
+e-avenida-circunvalar-con-transversal-15-1,Avenida Circunvalar con Transversal 15,5.834605,-73.026620,estimated
+e-avenida-circunvalar-con-via-san-luis-1,Avenida Circunvalar con Vía San Luis (Centro Recreacional del Norte),5.834803,-73.027046,estimated
+e-avenida-de-las-americas-con-carrera-17-1,Avenida de Las Américas con Carrera 17,5.823932,-73.038506,estimated
+e-avenida-de-las-americas-con-carrera-18-1,Avenida de Las Américas con Carrera 18 (Parque de Las Américas),5.823262,-73.038056,estimated
+e-avenida-de-las-americas-con-carrera-19-1,Avenida de Las Américas con Carrera 19,5.822126,-73.037055,estimated
+e-avenida-de-las-americas-con-carrera-20-1,Avenida de Las Américas con Carrera 20,5.821463,-73.036865,estimated
+e-avenida-de-las-americas-con-carrera-20-2,Avenida de Las Américas con Carrera 20,5.821412,-73.036579,estimated
+e-avenida-de-las-americas-con-carrera-22-1,Avenida de Las Américas con Carrera 22,5.819966,-73.035677,estimated
+e-avenida-de-las-americas-con-carrera-24-1,Avenida de Las Américas con Carrera 24,5.818834,-73.035174,estimated
+e-avenida-de-las-americas-con-carrera-25-1,Avenida de Las Américas con Carrera 25,5.817786,-73.034266,estimated
+e-avenida-de-las-americas-con-carrera-27-1,Avenida de Las Américas con Carrera 27,5.816517,-73.033651,estimated
+e-avenida-de-las-americas-con-carrera-28-1,Avenida de Las Américas con Carrera 28,5.815626,-73.032856,estimated
+e-avenida-de-las-americas-con-carrera-29-1,Avenida de Las Américas con Carrera 29,5.813836,-73.031913,estimated
+e-avenida-de-las-americas-con-carrera-34-1,Avenida de Las Américas con Carrera 34,5.811586,-73.030227,estimated
+e-avenida-de-las-americas-con-carrera-35-1,Avenida de Las Américas con Carrera 35,5.811056,-73.029875,estimated
+e-avenida-de-las-americas-con-carrera-37-1,Avenida de Las Américas con Carrera 37,5.809497,-73.028855,estimated
+e-avenida-de-las-americas-con-carrera-38-1,Avenida de Las Américas con Carrera 38,5.808923,-73.028715,estimated
+e-avenida-de-las-americas-con-carrera-38-2,Avenida de Las Américas con Carrera 38,5.808759,-73.028371,estimated
+e-avenida-de-las-americas-con-carrera-42-1,Avenida de Las Américas con Carrera 42,5.807256,-73.027638,estimated
+e-avenida-de-las-americas-con-glorieta-hospital-1,Avenida de Las Américas con Glorieta Hospital,5.813010,-73.031098,estimated
+e-avenida-el-sol-con-calle-10-1,Avenida El Sol con Calle 10,5.714622,-72.930376,estimated
+e-avenida-el-sol-con-calle-10-2,Avenida El Sol con Calle 10,5.715047,-72.930901,estimated
+e-avenida-el-sol-con-calle-11-1,Avenida El Sol con Calle 11,5.715955,-72.930690,estimated
+e-avenida-el-sol-con-calle-11-2,Avenida El Sol con Calle 11,5.715576,-72.930570,estimated
+e-avenida-el-sol-con-calle-12-1,Avenida El Sol con Calle 12,5.719100,-72.931401,estimated
+e-avenida-el-sol-con-carrera-10-1,Avenida El Sol con Carrera 10,5.711792,-72.929020,estimated
+e-avenida-el-sol-con-carrera-10-2,Avenida El Sol con Carrera 10,5.711912,-72.928671,estimated
+e-avenida-el-sol-con-carrera-12-1,Avenida El Sol con Carrera 12,5.713517,-72.929917,estimated
+e-avenida-el-sol-con-carrera-14-1,Avenida El Sol con Carrera 14,5.717098,-72.930225,estimated
+e-avenida-el-sol-con-carrera-20-1,Avenida El Sol con Carrera 20,5.723390,-72.932587,estimated
+e-avenida-el-sol-con-diagonal-14-1,Avenida El Sol con Diagonal 14,5.710547,-72.929023,estimated
+e-avenida-san-martin-con-avenida-el-sol-1,Avenida San Martín con Avenida El Sol,5.720606,-72.931596,estimated
+e-avenida-san-martin-con-avenida-el-sol-2,Avenida San Martín con Avenida El Sol,5.720723,-72.931742,estimated
+e-avenida-san-martin-con-calle-21-1,Avenida San Martín con Calle 21 (Parque Laguito),5.724357,-72.924261,estimated
+e-avenida-san-martin-con-calle-5-1,Avenida San Martín con Calle 5,5.711974,-72.937054,estimated
+e-avenida-san-martin-con-calle-7a-1,Avenida San Martín con Calle 7A,5.713988,-72.936160,estimated
+e-avenida-san-martin-con-calle-7b-1,Avenida San Martín con Calle 7B,5.714625,-72.935429,estimated
+e-avenida-san-martin-con-carrera-14-1,Avenida San Martín con Carrera 14,5.723874,-72.925561,estimated
+e-avenida-san-martin-con-diagonal-15-1,Avenida San Martín con Diagonal 15,5.722563,-72.929870,estimated
+e-avenida-san-martin-con-diagonal-15-2,Avenida San Martín con Diagonal 15,5.722280,-72.930125,estimated
+e-barrio-colombia-1,Barrio Colombia,5.838468,-73.042040,estimated
+e-barrio-oriente-1,Barrio Oriente,5.708205,-72.921042,estimated
+e-caleras-1,Caleras,5.748506,-72.946217,estimated
+e-calle-1-sur-con-carrera-18a-1,Calle 1 Sur con Carrera 18A,5.708829,-72.941415,estimated
+e-calle-1-sur-con-carrera-19a-1,Calle 1 Sur con Carrera 19A,5.709131,-72.941775,estimated
+e-calle-1-sur-con-carrera-22-1,Calle 1 Sur con Carrera 22,5.710189,-72.943704,estimated
+e-calle-1-sur-con-carrera-23-1,Calle 1 Sur con Carrera 23,5.710592,-72.944245,estimated
+e-calle-10-con-carrera-10-1,Calle 10 con Carrera 10,5.830104,-73.040348,estimated
+e-calle-10-con-carrera-10-2,Calle 10 con Carrera 10,5.713212,-72.927835,estimated
+e-calle-10-con-carrera-11-1,Calle 10 con Carrera 11,5.713684,-72.928683,estimated
+e-calle-10-con-carrera-12-1,Calle 10 con Carrera 12,5.714201,-72.929545,estimated
+e-calle-10-con-carrera-13-1,Calle 10 con Carrera 13,5.714697,-72.930326,estimated
+e-calle-10-con-carrera-17-1,Calle 10 con Carrera 17 (Parque de Las Américas),5.824195,-73.037333,estimated
+e-calle-10-con-carrera-23-1,Calle 10 con Carrera 23,5.819938,-73.034564,estimated
+e-calle-10-con-carrera-27-1,Calle 10 con Carrera 27,5.816947,-73.032586,estimated
+e-calle-10-con-carrera-27-2,Calle 10 con Carrera 27,5.817133,-73.032796,estimated
+e-calle-10-con-carrera-30-1,Calle 10 con Carrera 30,5.815385,-73.030927,estimated
+e-calle-10-con-diagonal-14-1,Calle 10 con Diagonal 14,5.819076,-73.033986,estimated
+e-calle-11-con-carrera-13-1,Calle 11 con Carrera 13,5.715521,-72.930257,estimated
+e-calle-11-con-carrera-15-1,Calle 11 con Carrera 15,5.716631,-72.931976,estimated
+e-calle-11-con-carrera-15-2,Calle 11 con Carrera 15,5.716662,-72.932293,estimated
+e-calle-11-con-carrera-20-1,Calle 11 con Carrera 20,5.822562,-73.035115,estimated
+e-calle-11-con-carrera-20-2,Calle 11 con Carrera 20,5.719000,-72.936056,estimated
+e-calle-11-con-carrera-21a-1,Calle 11 con Carrera 21A,5.719576,-72.936607,estimated
+e-calle-11-con-carrera-24-1,Calle 11 con Carrera 24,5.720472,-72.938140,estimated
+e-calle-11-con-carrera-25-1,Calle 11 con Carrera 25,5.720898,-72.938400,estimated
+e-calle-12-con-avenida-el-sol-1,Calle 12 con Avenida El Sol,5.716674,-72.930082,estimated
+e-calle-12-con-carrera-21-1,Calle 12 con Carrera 21,5.821929,-73.033892,estimated
+e-calle-12-con-carrera-21-2,Calle 12 con Carrera 21,5.822136,-73.034081,estimated
+e-calle-12-con-carrera-30-1,Calle 12 con Carrera 30,5.816366,-73.030811,estimated
+e-calle-13-con-carrera-13-1,Calle 13 con Carrera 13,5.828499,-73.036641,estimated
+e-calle-13-con-carrera-14-1,Calle 13 con Carrera 14 (Clínica Tundama),5.827688,-73.036176,estimated
+e-calle-13-con-carrera-16-1,Calle 13 con Carrera 16,5.826259,-73.035353,estimated
+e-calle-14-con-avenida-circunvalar-2,Calle 14 con Avenida Circunvalar,5.817481,-73.029372,estimated
+e-calle-14-con-carrera-16-1,Calle 14 con Carrera 16,5.826841,-73.034875,estimated
+e-calle-14-con-carrera-19-1,Calle 14 con Carrera 19,5.824548,-73.033587,estimated
+e-calle-14-con-carrera-27-1,Calle 14 con Carrera 27,5.724977,-72.938232,estimated
+e-calle-14-con-carrera-28-1,Calle 14 con Carrera 28,5.725123,-72.938318,estimated
+e-calle-14-con-carrera-5c-1,Calle 14 con Carrera 5C,5.836056,-73.041047,estimated
+e-calle-14-con-carrera-5c-2,Calle 14 con Carrera 5C,5.836286,-73.041208,estimated
+e-calle-14-con-carrera-7-2,Calle 14 con Carrera 7,5.834656,-73.039564,estimated
+e-calle-14-con-carrera-8-1,Calle 14 con Carrera 8,5.833275,-73.038384,estimated
+e-calle-14-con-carrera-9-1,Calle 14 con Carrera 9,5.832857,-73.038181,estimated
+e-calle-15-con-carrera-10-1,Calle 15 con Carrera 10,5.831708,-73.036731,estimated
+e-calle-15-con-carrera-10-2,Calle 15 con Carrera 10,5.718015,-72.925656,estimated
+e-calle-15-con-carrera-11-1,Calle 15 con Carrera 11,5.831048,-73.036330,estimated
+e-calle-15-con-carrera-12-1,Calle 15 con Carrera 12,5.830260,-73.035816,estimated
+e-calle-15-con-carrera-31-1,Calle 15 con Carrera 31,5.816414,-73.027729,estimated
+e-calle-15-con-carrera-37-1,Calle 15 con Carrera 37,5.811195,-73.024664,estimated
+e-calle-15-con-carrera-37b-1,Calle 15 con Carrera 37B,5.810552,-73.024210,estimated
+e-calle-15-con-carrera-40-1,Calle 15 con Carrera 40,5.809053,-73.023445,estimated
+e-calle-15a-con-carrera-5c-1,Calle 15A con Carrera 5C,5.836664,-73.037784,estimated
+e-calle-16-con-avenida-circunvalar-1,Calle 16 con Avenida Circunvalar,5.833408,-73.036654,estimated
+e-calle-16-con-avenida-circunvalar-2,Calle 16 con Avenida Circunvalar,5.833116,-73.036426,estimated
+e-calle-16-con-carrera-10-1,Calle 16 con Carrera 10,5.831916,-73.035754,estimated
+e-calle-16-con-carrera-10-2,Calle 16 con Carrera 10,5.718897,-72.924874,estimated
+e-calle-16-con-carrera-11-1,Calle 16 con Carrera 11,5.831304,-73.035389,estimated
+e-calle-16-con-carrera-11-2,Calle 16 con Carrera 11 (Plaza Seis de Septiembre),5.719368,-72.926047,estimated
+e-calle-16-con-carrera-12-2,Calle 16 con Carrera 12,5.720100,-72.927254,estimated
+e-calle-16-con-carrera-12a-1,Calle 16 con Carrera 12A,5.830069,-73.034703,estimated
+e-calle-16-con-carrera-19-1,Calle 16 con Carrera 19,5.825244,-73.031887,estimated
+e-calle-16-con-carrera-32-1,Calle 16 con Carrera 32,5.815265,-73.026106,estimated
+e-calle-16-con-carrera-35-1,Calle 16 con Carrera 35,5.813351,-73.025033,estimated
+e-calle-16-con-carrera-6a-1,Calle 16 con Carrera 6A,5.835698,-73.037099,estimated
+e-calle-16-con-carrera-7-1,Calle 16 con Carrera 7,5.835043,-73.036912,estimated
+e-calle-16-con-carrera-8-1,Calle 16 con Carrera 8,5.833874,-73.036701,estimated
+e-calle-17-con-avenida-circunvalar-1,Calle 17 con Avenida Circunvalar,5.833597,-73.035777,estimated
+e-calle-17-con-carrera-1a-1,Calle 17 con Carrera 1A,5.844000,-73.037561,estimated
+e-calle-17-con-carrera-1a-2,Calle 17 con Carrera 1A,5.844196,-73.037761,estimated
+e-calle-17-con-carrera-1a-4,Calle 17 con Carrera 1A,5.844880,-73.038260,estimated
+e-calle-17-con-carrera-1d-1,Calle 17 con Carrera 1D,5.842708,-73.036983,estimated
+e-calle-17-con-carrera-3a-1,Calle 17 con Carrera 3A,5.839571,-73.036572,estimated
+e-calle-17-con-carrera-4-1,Calle 17 con Carrera 4,5.838754,-73.036450,estimated
+e-calle-17-con-carrera-8-1,Calle 17 con Carrera 8,5.834468,-73.036167,estimated
+e-calle-17a-con-carrera-2-1,Calle 17A con Carrera 2,5.841101,-73.036018,estimated
+e-calle-17a-con-carrera-3a-1,Calle 17A con Carrera 3A,5.839971,-73.035892,estimated
+e-calle-17a-con-carrera-4a-1,Calle 17A con Carrera 4A,5.838670,-73.035746,estimated
+e-calle-17a-con-carrera-5c-1,Calle 17A con Carrera 5C,5.837036,-73.035563,estimated
+e-calle-17a-con-carrera-6-1,Calle 17A con Carrera 6,5.836401,-73.035492,estimated
+e-calle-18-con-carrera-1b-1,Calle 18 con Carrera 1B,5.843173,-73.035660,estimated
+e-calle-18-con-carrera-3-1,Calle 18 con Carrera 3,5.840746,-73.034956,estimated
+e-calle-18-con-carrera-5-1,Calle 18 con Carrera 5,5.837971,-73.034543,estimated
+e-calle-18-con-carrera-9a-1,Calle 18 con Carrera 9A,5.719917,-72.923334,estimated
+e-calle-18-con-diagonal-17a-1,Calle 18 con Diagonal 17A,5.845640,-73.036139,estimated
+e-calle-19-con-carrera-17-1,Calle 19 con Carrera 17,5.827956,-73.030545,estimated
+e-calle-19-con-carrera-42-1,Calle 19 con Carrera 42,5.808703,-73.019662,estimated
+e-calle-1a-con-carrera-10a-1,Calle 1A con Carrera 10A,5.705027,-72.934527,estimated
+e-calle-1a-con-carrera-5-1,Calle 1A con Carrera 5,5.826594,-73.049368,estimated
+e-calle-1a-con-carrera-8-1,Calle 1A con Carrera 8,5.825162,-73.047356,estimated
+e-calle-1a-con-carrera-8-2,Calle 1A con Carrera 8,5.825098,-73.047084,estimated
+e-calle-2-con-calle-2a-1,Calle 2 con Calle 2A,5.821981,-73.042254,estimated
+e-calle-2-con-carrera-1-1,Calle 2 con Carrera 1,5.789515,-73.064369,estimated
+e-calle-2-con-carrera-12-1,Calle 2 con Carrera 12,5.824000,-73.044248,estimated
+e-calle-2-con-carrera-13bis-1,Calle 2 con Carrera 13BIS,5.823927,-73.043723,estimated
+e-calle-2-con-carrera-13bis-2,Calle 2 con Carrera 13BIS,5.823797,-73.043475,estimated
+e-calle-2-con-carrera-27-1,Calle 2 con Carrera 27,5.712624,-72.945691,estimated
+e-calle-2-con-via-paipa-duitama-1,Calle 2 con Vía a Paipa,5.789358,-73.064541,estimated
+e-calle-20-con-carrera-17a-1,Calle 20 con Carrera 17A,5.827382,-73.029309,estimated
+e-calle-20-con-carrera-19a-1,Calle 20 con Carrera 19A,5.826701,-73.028948,estimated
+e-calle-20-con-carrera-21-1,Calle 20 con Carrera 21,5.825565,-73.028317,estimated
+e-calle-20-con-carrera-23-2,Calle 20 con Carrera 23,5.824384,-73.027559,estimated
+e-calle-20-con-carrera-6-1,Calle 20 con Carrera 6 (Polideportivo Manzanares),5.837244,-73.032424,estimated
+e-calle-21-con-avenida-circunvalar-1,Calle 21 con Avenida Circunvalar,5.825293,-73.026394,estimated
+e-calle-21-con-carrera-11-1,Calle 21 con Carrera 11 (Parque Laguito),5.723575,-72.923244,estimated
+e-calle-21-con-carrera-11-2,Calle 21 con Carrera 11 (Parque Laguito),5.723522,-72.923484,estimated
+e-calle-21-con-carrera-25-1,Calle 21 con Carrera 25,5.823849,-73.025659,estimated
+e-calle-21-con-carrera-26-1,Calle 21 con Carrera 26,5.822910,-73.025051,estimated
+e-calle-21-con-carrera-28-1,Calle 21 con Carrera 28,5.821799,-73.024499,estimated
+e-calle-21-con-carrera-30-1,Calle 21 con Carrera 30,5.820902,-73.023908,estimated
+e-calle-21-con-carrera-43-1,Calle 21 con Carrera 43,5.808347,-73.017585,estimated
+e-calle-21-con-carrera-43-2,Calle 21 con Carrera 43,5.808534,-73.017795,estimated
+e-calle-22-con-carrera-11-bis-1,Calle 22 con Carrera 11 Bis (Parque Laguito),5.724489,-72.923364,estimated
+e-calle-22-con-carrera-11b-2,Calle 22 con Carrera 11B,5.725364,-72.924866,estimated
+e-calle-22-con-carrera-17-1,Calle 22 con Carrera 17,5.726629,-72.927397,estimated
+e-calle-22-con-carrera-18-1,Calle 22 con Carrera 18,5.827716,-73.027192,estimated
+e-calle-22-con-carrera-19-1,Calle 22 con Carrera 19,5.827288,-73.026954,estimated
+e-calle-22-con-diagonal-20-1,Calle 22 con Diagonal 20,5.826821,-73.026789,estimated
+e-calle-23-con-transversal-11-1,Calle 23 con Transversal 11,5.832233,-73.028996,estimated
+e-calle-23a-con-carrera-30-1,Calle 23A con Carrera 30,5.821719,-73.022534,estimated
+e-calle-24-con-carrera-11a-1,Calle 24 con Carrera 11A,5.725972,-72.922743,estimated
+e-calle-24-con-carrera-12-1,Calle 24 con Carrera 12,5.726990,-72.924743,estimated
+e-calle-26-con-carrera-9-1,Calle 26 con Carrera 9,5.725922,-72.919278,estimated
+e-calle-27-con-carrera-16-1,Calle 27 con Carrera 16,5.833665,-73.026896,estimated
+e-calle-27-con-carrera-16a-1,Calle 27 con Carrera 16A (Salud del Tundama),5.833373,-73.026332,estimated
+e-calle-27-con-carrera-20-1,Calle 27 con Carrera 20,5.730804,-72.927255,estimated
+e-calle-27-con-carrera-9a-1,Calle 27 con Carrera 9A,5.727389,-72.919551,estimated
+e-calle-27-con-transversal-24-1,Calle 27 con Transversal 24,5.734135,-72.929195,estimated
+e-calle-27-con-transversal-25-1,Calle 27 con Transversal 25,5.734245,-72.929145,estimated
+e-calle-27a-con-transversal-22a-1,Calle 27A con Transversal 22A,5.731872,-72.928289,estimated
+e-calle-27a-con-transversal-22b-1,Calle 27A con Transversal 22B,5.732198,-72.928301,estimated
+e-calle-27a-con-transversal-27-1,Calle 27A con Transversal 27,5.735682,-72.930354,estimated
+e-calle-29-con-carrera-10a-1,Calle 29 con Carrera 10A (Coliseo),5.729664,-72.919363,estimated
+e-calle-29-con-carrera-11-1,Calle 29 con Carrera 11 (Coliseo),5.730155,-72.920130,estimated
+e-calle-2a-con-carrera-17a-1,Calle 2A con Carrera 17A,5.821734,-73.041987,estimated
+e-calle-2a-con-carrera-24-1,Calle 2A con Carrera 24,5.712601,-72.943861,estimated
+e-calle-2a-con-carrera-24a-1,Calle 2A con Carrera 24A,5.712731,-72.944339,estimated
+e-calle-2a-con-carrera-28-1,Calle 2A con Carrera 28,5.713662,-72.946223,estimated
+e-calle-2e-con-carrera-23-1,Calle 2E con Carrera 23,5.713317,-72.942708,estimated
+e-calle-2e-con-carrera-24a-1,Calle 2E con Carrera 24A,5.713953,-72.943682,estimated
+e-calle-2e-con-carrera-25b-1,Calle 2E con Carrera 25B,5.714169,-72.943907,estimated
+e-calle-2e-con-carrera-26a-1,Calle 2E con Carrera 26A,5.714643,-72.944723,estimated
+e-calle-3-con-calle-1-1,Calle 3 con Calle 1,5.817373,-73.037920,estimated
+e-calle-3-con-calle-25-1,Calle 3 con Calle 25,5.816138,-73.036957,estimated
+e-calle-3-con-calle-28-1,Calle 3 con Calle 28,5.815484,-73.036559,estimated
+e-calle-3-con-calle-4-1,Calle 3 con Calle 4,5.827934,-73.049550,estimated
+e-calle-3-con-carrera-35-1,Calle 3 con Carrera 35 (La Gran Plaza Real),5.809794,-73.032406,estimated
+e-calle-3-con-carrera-42-1,Calle 3 con Carrera 42,5.806506,-73.031151,estimated
+e-calle-3-con-carrera-5aa-1,Calle 3 con Carrera 5AA,5.703891,-72.928150,estimated
+e-calle-3-con-carrera-5ab-1,Calle 3 con Carrera 5AB,5.704088,-72.928677,estimated
+e-calle-3-con-carrera-7-1,Calle 3 con Carrera 7,5.826304,-73.047086,estimated
+e-calle-3-con-carrera-7-2,Calle 3 con Carrera 7,5.826354,-73.047358,estimated
+e-calle-3-con-carrera-9-1,Calle 3 con Carrera 9,5.825428,-73.045389,estimated
+e-calle-3-con-carrera-9a-1,Calle 3 con Carrera 9A,5.825261,-73.045073,estimated
+e-calle-3-sur-con-carrera-13-1,Calle 3 Sur con Carrera 13,5.702486,-72.939078,estimated
+e-calle-3-sur-con-carrera-14-3,Calle 3 Sur con Carrera 14,5.703286,-72.940442,estimated
+e-calle-3-sur-con-carrera-15-1,Calle 3 Sur con Carrera 15,5.703822,-72.941663,estimated
+e-calle-3-sur-con-carrera-15-2,Calle 3 Sur con Carrera 15,5.703613,-72.941547,estimated
+e-calle-3-sur-con-carrera-17-1,Calle 3 Sur con Carrera 17,5.704388,-72.943369,estimated
+e-calle-3-sur-con-carrera-18-1,Calle 3 Sur con Carrera 18,5.704799,-72.943931,estimated
+e-calle-34-con-carrera-11-1,Calle 34 con Carrera 11,5.735537,-72.918559,estimated
+e-calle-34-con-carrera-12-1,Calle 34 con Carrera 12,5.736671,-72.919984,estimated
+e-calle-37-con-carrera-10a-bis-1,Calle 37 con Carrera 10A Bis,5.736052,-72.914134,estimated
+e-calle-37-con-carrera-10a-bis-2,Calle 37 con Carrera 10A Bis,5.735968,-72.913866,estimated
+e-calle-3a-con-carrera-10-1,Calle 3A con Carrera 10,5.825368,-73.044520,estimated
+e-calle-4-con-carrera-10-1,Calle 4 con Carrera 10,5.825783,-73.044309,estimated
+e-calle-4-con-carrera-10-2,Calle 4 con Carrera 10,5.825818,-73.043994,estimated
+e-calle-4-con-carrera-12-1,Calle 4 con Carrera 12,5.824491,-73.041870,estimated
+e-calle-4-con-carrera-14-1,Calle 4 con Carrera 14,5.824439,-73.042184,estimated
+e-calle-4-con-carrera-4-1,Calle 4 con Carrera 4,5.827775,-73.048814,estimated
+e-calle-4-con-carrera-6-1,Calle 4 con Carrera 6,5.827158,-73.047838,estimated
+e-calle-4-con-carrera-6-2,Calle 4 con Carrera 6,5.705529,-72.929234,estimated
+e-calle-4-con-carrera-6-3,Calle 4 con Carrera 6,5.705701,-72.929446,estimated
+e-calle-4-con-carrera-7-1,Calle 4 con Carrera 7,5.826937,-73.047050,estimated
+e-calle-4-con-carrera-7-2,Calle 4 con Carrera 7,5.826944,-73.046342,estimated
+e-calle-4-con-carrera-9-1,Calle 4 con Carrera 9,5.826241,-73.045267,estimated
+e-calle-4-con-diagonal-8-1,Calle 4 con Diagonal 8,5.825396,-73.043586,estimated
+e-calle-40-con-carrera-10a-bis-1,Calle 40 con Carrera 10A Bis,5.738149,-72.913244,estimated
+e-calle-40-con-carrera-10a-bis-2,Calle 40 con Carrera 10A Bis,5.738265,-72.913499,estimated
+e-calle-43-con-carrera-10aa2-1,Calle 43 con Carrera 10AA2,5.739270,-72.911811,estimated
+e-calle-5-con-carrera-16-1,Calle 5 con Carrera 16,5.711840,-72.936577,estimated
+e-calle-5-con-carrera-19-1,Calle 5 con Carrera 19,5.820757,-73.039174,estimated
+e-calle-5-con-carrera-19-2,Calle 5 con Carrera 19,5.713125,-72.938913,estimated
+e-calle-5-con-carrera-19a-1,Calle 5 con Carrera 19A,5.713415,-72.939217,estimated
+e-calle-5-con-carrera-21-1,Calle 5 con Carrera 21,5.819523,-73.038476,estimated
+e-calle-5-con-carrera-22b-1,Calle 5 con Carrera 22B,5.714513,-72.941590,estimated
+e-calle-5-con-carrera-4-1,Calle 5 con Carrera 4,5.829313,-73.048145,estimated
+e-calle-5-sur-con-carrera-15-1,Calle 5 Sur con Carrera 15,5.702012,-72.942846,estimated
+e-calle-54-cerca-de-calle-54a-1,Calle 54 con Calle 54A,5.749654,-72.905538,estimated
+e-calle-54-con-carrera-10a-1,Calle 54 con Carrera 10A,5.745551,-72.901461,estimated
+e-calle-54-con-carrera-10a-2,Calle 54 con Carrera 10A,5.752172,-72.908077,estimated
+e-calle-57-con-carrera-12-1,Calle 57 con Carrera 12,5.756905,-72.906751,estimated
+e-calle-5a-con-carrera-25-1,Calle 5A con Carrera 25,5.715789,-72.942287,estimated
+e-calle-6-con-carrera-17-1,Calle 6 con Carrera 17,5.823193,-73.040044,estimated
+e-calle-6-con-carrera-35a-1,Calle 6 con Carrera 35A (La Gran Plaza Real),5.809517,-73.031774,estimated
+e-calle-6-con-carrera-38-1,Calle 6 con Carrera 38,5.807362,-73.030820,estimated
+e-calle-6-con-carrera-38-2,Calle 6 con Carrera 38,5.808546,-73.031372,estimated
+e-calle-6-con-carrera-4a-1,Calle 6 con Carrera 4A,5.705442,-72.924676,estimated
+e-calle-6-sur-con-carrera-16-bis-1,Calle 6 Sur con Carrera 16 Bis,5.702088,-72.944572,estimated
+e-calle-6-sur-con-carrera-16-bis-2,Calle 6 Sur con Carrera 16 Bis,5.701988,-72.944310,estimated
+e-calle-6-sur-con-carrera-27-1,Calle 6 Sur con Carrera 27,5.702876,-72.946792,estimated
+e-calle-7-con-carrera-14-1,Calle 7 con Carrera 14,5.712257,-72.934072,estimated
+e-calle-7-con-carrera-25-1,Calle 7 con Carrera 25,5.816645,-73.035882,estimated
+e-calle-7-con-carrera-26-1,Calle 7 con Carrera 26,5.816247,-73.035163,estimated
+e-calle-7-con-carrera-26-2,Calle 7 con Carrera 26,5.718025,-72.942137,estimated
+e-calle-7-con-carrera-42-1,Calle 7 con Carrera 42,5.806601,-73.028873,estimated
+e-calle-7-con-carrera-42-2,Calle 7 con Carrera 42,5.805583,-73.028815,estimated
+e-calle-7-con-transversal-47-1,Calle 7 con Transversal 47,5.802683,-73.028496,estimated
+e-calle-7-con-transversal-7-1,Calle 7 con Transversal 7,5.708968,-72.928853,estimated
+e-calle-8-con-carrera-26a-1,Calle 8 con Carrera 26A,5.816123,-73.034126,estimated
+e-calle-8-con-carrera-28-1,Calle 8 con Carrera 28,5.815605,-73.033882,estimated
+e-calle-8-con-carrera-29-1,Calle 8 con Carrera 29,5.814008,-73.032736,estimated
+e-calle-8-con-carrera-29-2,Calle 8 con Carrera 29,5.813505,-73.032257,estimated
+e-calle-8-con-carrera-8-1,Calle 8 con Carrera 8,5.710308,-72.927326,estimated
+e-calle-8-con-carrera-9-1,Calle 8 con Carrera 9,5.710784,-72.928282,estimated
+e-calle-9-1,Calle 9,5.718277,-72.911858,estimated
+e-calle-9-cerca-de-carrera-4-1,Calle 9 con Carrera 4,5.717630,-72.917116,estimated
+e-calle-9-cerca-de-carrera-7-1,Calle 9 con Carrera 7,5.719896,-72.915687,estimated
+e-calle-9-cerca-de-carrera-7-2,Calle 9 con Carrera 7,5.719274,-72.914259,estimated
+e-calle-9-con-calle-9a-1,Calle 9 con Calle 9A,5.710728,-72.922624,estimated
+e-calle-9-con-calle-9a-2,Calle 9 con Calle 9A,5.709915,-72.921627,estimated
+e-calle-9-con-carrera-19-1,Calle 9 con Carrera 19,5.717193,-72.936073,estimated
+e-calle-9-con-carrera-22-1,Calle 9 con Carrera 22,5.718524,-72.938093,estimated
+e-calle-9-con-carrera-23-1,Calle 9 con Carrera 23,5.718857,-72.938487,estimated
+e-calle-9-con-carrera-3a-1,Calle 9 con Carrera 3A,5.712816,-72.920098,estimated
+e-calle-9-con-carrera-4-1,Calle 9 con Carrera 4,5.715172,-72.918337,estimated
+e-calle-9-con-carrera-7-1,Calle 9 con Carrera 7,5.710550,-72.925733,estimated
+e-calle-9-con-carrera-9-1,Calle 9 con Carrera 9,5.712052,-72.927754,estimated
+e-calle-9a-con-carrera-8a-1,Calle 9A con Carrera 8A (Parque Guadalupe),5.829564,-73.042420,estimated
+e-calle-9a-con-carrera-8a-2,Calle 9A con Carrera 8A (Parque Guadalupe),5.829613,-73.042693,estimated
+e-callejuelas-1,Callejuelas,5.666414,-72.965127,estimated
+e-carrera-10-con-avenida-circunvalar-1,Carrera 10 con Avenida Circunvalar,5.834788,-73.032146,estimated
+e-carrera-10-con-calle-10-1,Carrera 10 con Calle 10,5.829977,-73.040373,estimated
+e-carrera-10-con-calle-10-2,Carrera 10 con Calle 10,5.713386,-72.927937,estimated
+e-carrera-10-con-calle-11-1,Carrera 10 con Calle 11 (Plaza de la Villa),5.714261,-72.927487,estimated
+e-carrera-10-con-calle-12-1,Carrera 10 con Calle 12 (Clínica Julio Sandoval),5.715118,-72.926976,estimated
+e-carrera-10-con-calle-13-1,Carrera 10 con Calle 13,5.716028,-72.926534,estimated
+e-carrera-10-con-calle-14-1,Carrera 10 con Calle 14,5.716828,-72.926154,estimated
+e-carrera-10-con-calle-15-1,Carrera 10 con Calle 15,5.718118,-72.925491,estimated
+e-carrera-10-con-calle-16-1,Carrera 10 con Calle 16,5.719066,-72.924976,estimated
+e-carrera-10-con-calle-17-1,Carrera 10 con Calle 17,5.719827,-72.924588,estimated
+e-carrera-10-con-calle-17b-1,Carrera 10 con Calle 17B,5.833050,-73.034019,estimated
+e-carrera-10a-con-calle-28-1,Carrera 10A con Calle 28,5.729178,-72.919642,estimated
+e-carrera-10a-con-calle-29a-1,Carrera 10A con Calle 29A (Coliseo),5.730054,-72.918792,estimated
+e-carrera-10a-con-calle-30-1,Carrera 10A con Calle 30,5.730975,-72.918096,estimated
+e-carrera-10a-con-calle-31-1,Carrera 10A con Calle 31,5.731501,-72.917429,estimated
+e-carrera-10a-con-calle-32-1,Carrera 10A con Calle 32,5.732579,-72.916156,estimated
+e-carrera-10a-con-calle-34-1,Carrera 10A con Calle 34,5.733176,-72.915400,estimated
+e-carrera-10a-con-calle-34a-1,Carrera 10A con Calle 34A,5.733821,-72.914724,estimated
+e-carrera-10a-con-calle-35-1,Carrera 10A con Calle 35,5.734283,-72.914136,estimated
+e-carrera-10a-con-calle-36-1,Carrera 10A con Calle 36,5.734778,-72.913385,estimated
+e-carrera-10a-con-calle-37-1,Carrera 10A con Calle 37,5.735356,-72.912711,estimated
+e-carrera-10a-con-calle-40-1,Carrera 10A con Calle 40,5.736740,-72.911477,estimated
+e-carrera-10a-con-calle-41a-1,Carrera 10A con Calle 41A,5.737327,-72.910843,estimated
+e-carrera-10a-con-calle-44-1,Carrera 10A con Calle 44,5.738583,-72.909327,estimated
+e-carrera-10a-con-calle-45-1,Carrera 10A con Calle 45,5.739165,-72.908771,estimated
+e-carrera-10a-con-calle-46-1,Carrera 10A con Calle 46,5.740731,-72.906265,estimated
+e-carrera-10a-con-calle-47-1,Carrera 10A con Calle 47,5.742603,-72.903469,estimated
+e-carrera-10a-con-calle-47-2,Carrera 10A con Calle 47,5.742856,-72.903348,estimated
+e-carrera-10b-con-calle-38-1,Carrera 10B con Calle 38,5.737530,-72.915058,estimated
+e-carrera-10b-con-calle-38-2,Carrera 10B con Calle 38,5.737272,-72.915167,estimated
+e-carrera-11-con-calle-12-1,Carrera 11 con Calle 12,5.712704,-72.929802,estimated
+e-carrera-11-con-calle-12-sur-1,Carrera 11 con Calle 12 Sur,5.698220,-72.940351,estimated
+e-carrera-11-con-calle-17-1,Carrera 11 con Calle 17,5.719954,-72.925394,estimated
+e-carrera-11-con-calle-18-1,Carrera 11 con Calle 18,5.720616,-72.925028,estimated
+e-carrera-11-con-calle-19-1,Carrera 11 con Calle 19,5.721594,-72.924474,estimated
+e-carrera-11-con-calle-1b-sur-1,Carrera 11 con Calle 1B Sur,5.704352,-72.936591,estimated
+e-carrera-11-con-calle-1b-sur-2,Carrera 11 con Calle 1B Sur,5.704036,-72.936592,estimated
+e-carrera-11-con-calle-2-1,Carrera 11 con Calle 2,5.706521,-72.935168,estimated
+e-carrera-11-con-calle-2-2,Carrera 11 con Calle 2,5.706177,-72.935196,estimated
+e-carrera-11-con-calle-20-1,Carrera 11 con Calle 20,5.722433,-72.924003,estimated
+e-carrera-11-con-calle-21-1,Carrera 11 con Calle 21,5.723394,-72.923465,estimated
+e-carrera-11-con-calle-22-1,Carrera 11 con Calle 22 (Centro Comercial Iwoka),5.724119,-72.923049,estimated
+e-carrera-11-con-calle-24-1,Carrera 11 con Calle 24,5.725868,-72.922304,estimated
+e-carrera-11-con-calle-26a-1,Carrera 11 con Calle 26A (Universidad de Boyacá),5.727626,-72.921460,estimated
+e-carrera-11-con-calle-27-1,Carrera 11 con Calle 27 (Universidad de Boyacá),5.728243,-72.920929,estimated
+e-carrera-11-con-calle-29-1,Carrera 11 con Calle 29,5.730319,-72.920240,estimated
+e-carrera-11-con-calle-29a-1,Carrera 11 con Calle 29A,5.730772,-72.919803,estimated
+e-carrera-11-con-calle-2b-sur-1,Carrera 11 con Calle 2B Sur,5.701625,-72.938190,estimated
+e-carrera-11-con-calle-3-sur-2,Carrera 11 con Calle 3 Sur,5.702163,-72.937986,estimated
+e-carrera-11-con-calle-32-1,Carrera 11 con Calle 32,5.732992,-72.919261,estimated
+e-carrera-11-con-calle-32-2,Carrera 11 con Calle 32,5.733850,-72.918776,estimated
+e-carrera-11-con-calle-34-1,Carrera 11 con Calle 34,5.735648,-72.918397,estimated
+e-carrera-11-con-calle-34a-1,Carrera 11 con Calle 34A,5.735811,-72.918093,estimated
+e-carrera-11-con-calle-37-1,Carrera 11 con Calle 37,5.738021,-72.916960,estimated
+e-carrera-11-con-calle-37-2,Carrera 11 con Calle 37,5.737709,-72.916991,estimated
+e-carrera-11-con-calle-4-1,Carrera 11 con Calle 4,5.708729,-72.933445,estimated
+e-carrera-11-con-calle-4-2,Carrera 11 con Calle 4,5.708423,-72.933490,estimated
+e-carrera-11-con-calle-4-sur-1,Carrera 11 con Calle 4 Sur,5.701106,-72.938606,estimated
+e-carrera-11-con-calle-40-1,Carrera 11 con Calle 40,5.739581,-72.915354,estimated
+e-carrera-11-con-calle-43-1,Carrera 11 con Calle 43,5.741681,-72.914548,estimated
+e-carrera-11-con-calle-43-2,Carrera 11 con Calle 43,5.742067,-72.914712,estimated
+e-carrera-11-con-calle-5-sur-1,Carrera 11 con Calle 5 Sur,5.699805,-72.939007,estimated
+e-carrera-11-con-calle-5-sur-2,Carrera 11 con Calle 5 Sur,5.700077,-72.938942,estimated
+e-carrera-11-con-calle-7-1,Carrera 11 con Calle 7,5.711041,-72.932040,estimated
+e-carrera-11-con-calle-7-2,Carrera 11 con Calle 7,5.710721,-72.932004,estimated
+e-carrera-11-con-carrera-39a-1,Carrera 11 con Carrera 39A,5.739602,-72.915621,estimated
+e-carrera-11-con-transversal-12-1,Carrera 11 con Transversal 12,5.737831,-72.917099,estimated
+e-carrera-12-con-calle-13-1,Carrera 12 con Calle 13,5.717078,-72.928303,estimated
+e-carrera-12-con-calle-15-1,Carrera 12 con Calle 15 (Alcaldía),5.719250,-72.927433,estimated
+e-carrera-12-con-calle-17-1,Carrera 12 con Calle 17,5.720988,-72.926780,estimated
+e-carrera-12-con-calle-18-1,Carrera 12 con Calle 18,5.721700,-72.926496,estimated
+e-carrera-12-con-calle-19-1,Carrera 12 con Calle 19,5.722760,-72.926076,estimated
+e-carrera-12-con-calle-2-1,Carrera 12 con Calle 2,5.823832,-73.044138,estimated
+e-carrera-12-con-calle-24-1,Carrera 12 con Calle 24,5.726882,-72.924915,estimated
+e-carrera-12-con-calle-27-1,Carrera 12 con Calle 27,5.728781,-72.924112,estimated
+e-carrera-12-con-calle-27-2,Carrera 12 con Calle 27,5.729059,-72.924069,estimated
+e-carrera-12-con-calle-29a-1,Carrera 12 con Calle 29A,5.732341,-72.922579,estimated
+e-carrera-12-con-calle-29a-2,Carrera 12 con Calle 29A,5.732619,-72.922541,estimated
+e-carrera-12-con-calle-30-1,Carrera 12 con Calle 30,5.733050,-72.922287,estimated
+e-carrera-12-con-calle-31-1,Carrera 12 con Calle 31,5.734103,-72.921800,estimated
+e-carrera-12-con-calle-31-2,Carrera 12 con Calle 31,5.734373,-72.921724,estimated
+e-carrera-12-con-calle-33a-1,Carrera 12 con Calle 33A,5.735797,-72.920676,estimated
+e-carrera-12-con-calle-47-1,Carrera 12 con Calle 47,5.747272,-72.914495,estimated
+e-carrera-12-con-calle-53a-1,Carrera 12 con Calle 53A,5.751981,-72.911125,estimated
+e-carrera-12-con-calle-54-1,Carrera 12 con Calle 54,5.753807,-72.909659,estimated
+e-carrera-12-con-calle-57-1,Carrera 12 con Calle 57,5.756847,-72.906915,estimated
+e-carrera-12-con-transversal-17a-1,Carrera 12 con Transversal 17A,5.724175,-72.925646,estimated
+e-carrera-13-con-calle-12-1,Carrera 13 con Calle 12 (Éxito),5.716274,-72.929653,estimated
+e-carrera-13-con-calle-13-1,Carrera 13 con Calle 13,5.717233,-72.929113,estimated
+e-carrera-13-con-calle-15-1,Carrera 13 con Calle 15,5.829343,-73.035420,estimated
+e-carrera-13-con-calle-15-2,Carrera 13 con Calle 15 (Alcaldía),5.719164,-72.928053,estimated
+e-carrera-13-con-calle-17-1,Carrera 13 con Calle 17 (Biblioteca Comfaboy),5.830190,-73.034047,estimated
+e-carrera-14-con-avenida-el-sol-1,Carrera 14 con Avenida El Sol,5.717156,-72.930464,estimated
+e-carrera-14-con-calle-14-1,Carrera 14 con Calle 14,5.718508,-72.929409,estimated
+e-carrera-14-con-calle-15-1,Carrera 14 con Calle 15,5.719639,-72.928567,estimated
+e-carrera-14-con-calle-1a-sur-1,Carrera 14 con Calle 1A Sur,5.706310,-72.938428,estimated
+e-carrera-14-con-calle-2b-sur-1,Carrera 14 con Calle 2B Sur,5.708630,-72.936688,estimated
+e-carrera-14-con-calle-3-bis-1,Carrera 14 con Calle 3 Bis (Clínica Valle del Sol),5.709660,-72.935752,estimated
+e-carrera-14-con-calle-3-sur-1,Carrera 14 con Calle 3 Sur,5.703479,-72.940596,estimated
+e-carrera-14-con-calle-3-sur-2,Carrera 14 con Calle 3 Sur,5.703122,-72.940676,estimated
+e-carrera-14-con-calle-4-1,Carrera 14 con Calle 4 (Clínica Valle del Sol),5.710240,-72.935486,estimated
+e-carrera-14-con-calle-5-1,Carrera 14 con Calle 5,5.711091,-72.934839,estimated
+e-carrera-14-con-calle-7-1,Carrera 14 con Calle 7,5.712041,-72.933936,estimated
+e-carrera-14-con-calle-7a-1,Carrera 14 con Calle 7A,5.712881,-72.933530,estimated
+e-carrera-14-con-calle-9-1,Carrera 14 con Calle 9 (Bomberos),5.714460,-72.932112,estimated
+e-carrera-14-con-calle-9a-1,Carrera 14 con Calle 9A,5.715133,-72.931844,estimated
+e-carrera-14-con-carrera-15-1,Carrera 14 con Carrera 15,5.704677,-72.939673,estimated
+e-carrera-15-con-calle-11-1,Carrera 15 con Calle 11,5.716495,-72.932223,estimated
+e-carrera-15-con-calle-5-sur-1,Carrera 15 con Calle 5 Sur,5.702109,-72.942654,estimated
+e-carrera-15-con-carrera-16-1,Carrera 15 con Carrera 16,5.824507,-73.039626,estimated
+e-carrera-15-con-carrera-16-2,Carrera 15 con Carrera 16,5.824759,-73.039435,estimated
+e-carrera-16-con-calle-11-1,Carrera 16 con Calle 11,5.825708,-73.036630,estimated
+e-carrera-16-con-calle-12-1,Carrera 16 con Calle 12,5.826072,-73.035984,estimated
+e-carrera-16-con-calle-15-1,Carrera 16 con Calle 15,5.827256,-73.033959,estimated
+e-carrera-16-con-calle-20-1,Carrera 16 con Calle 20,5.829941,-73.030506,estimated
+e-carrera-16-con-calle-32-1,Carrera 16 con Calle 32,5.836460,-73.019921,estimated
+e-carrera-16-con-calle-33-1,Carrera 16 con Calle 33,5.836738,-73.019251,estimated
+e-carrera-16-con-calle-34-1,Carrera 16 con Calle 34,5.837075,-73.018817,estimated
+e-carrera-16a-con-calle-10-1,Carrera 16A con Calle 10 (Policía),5.825003,-73.037734,estimated
+e-carrera-17-con-calle-12a-1,Carrera 17 con Calle 12A,5.825345,-73.035502,estimated
+e-carrera-17-con-calle-16-1,Carrera 17 con Calle 16,5.826750,-73.032990,estimated
+e-carrera-17-con-calle-17-1,Carrera 17 con Calle 17,5.827115,-73.032332,estimated
+e-carrera-17-con-calle-19-1,Carrera 17 con Calle 19,5.827956,-73.030754,estimated
+e-carrera-17-con-calle-1w-1,Carrera 17 con Calle 1W,5.821259,-73.043099,estimated
+e-carrera-17a-con-calle-2-1,Carrera 17A con Calle 2,5.821999,-73.042052,estimated
+e-carrera-18-con-calle-1-sur-1,Carrera 18 con Calle 1 Sur,5.708728,-72.940922,estimated
+e-carrera-18-con-calle-12a-1,Carrera 18 con Calle 12A,5.824865,-73.034917,estimated
+e-carrera-18-con-calle-15-1,Carrera 18 con Calle 15,5.825829,-73.033114,estimated
+e-carrera-18-con-calle-1b-sur-1,Carrera 18 con Calle 1B Sur,5.707232,-72.942038,estimated
+e-carrera-18-con-calle-1b-sur-2,Carrera 18 con Calle 1B Sur,5.707490,-72.941928,estimated
+e-carrera-18-con-calle-2-1,Carrera 18 con Calle 2,5.709292,-72.940368,estimated
+e-carrera-18-con-calle-20-1,Carrera 18 con Calle 20,5.827282,-73.029061,estimated
+e-carrera-18-con-calle-20a-1,Carrera 18 con Calle 20A,5.827301,-73.028417,estimated
+e-carrera-18-con-calle-20a-2,Carrera 18 con Calle 20A,5.827446,-73.028180,estimated
+e-carrera-18-con-calle-22-1,Carrera 18 con Calle 22,5.827902,-73.027177,estimated
+e-carrera-18-con-calle-23a-1,Carrera 18 con Calle 23A,5.828296,-73.026032,estimated
+e-carrera-18-con-calle-23a-2,Carrera 18 con Calle 23A,5.828481,-73.025822,estimated
+e-carrera-18-con-calle-2a-1,Carrera 18 con Calle 2A,5.710481,-72.939459,estimated
+e-carrera-18-con-calle-2b-sur-1,Carrera 18 con Calle 2B Sur,5.706030,-72.943108,estimated
+e-carrera-18-con-calle-3-1,Carrera 18 con Calle 3,5.711244,-72.938751,estimated
+e-carrera-18-con-calle-3a-2,Carrera 18 con Calle 3A,5.712113,-72.938156,estimated
+e-carrera-18-con-calle-4-1,Carrera 18 con Calle 4,5.821459,-73.040556,estimated
+e-carrera-18-con-calle-5-1,Carrera 18 con Calle 5,5.821994,-73.039866,estimated
+e-carrera-18-con-calle-5a-sur-1,Carrera 18 con Calle 5A Sur,5.703751,-72.944896,estimated
+e-carrera-18-con-calle-6-1,Carrera 18 con Calle 6,5.713397,-72.937164,estimated
+e-carrera-18-con-calle-6-2,Carrera 18 con Calle 6,5.713723,-72.937167,estimated
+e-carrera-18-con-calle-6-sur-1,Carrera 18 con Calle 6 Sur,5.703030,-72.945548,estimated
+e-carrera-18-con-calle-8-1,Carrera 18 con Calle 8,5.715707,-72.935736,estimated
+e-carrera-18-con-calle-8-2,Carrera 18 con Calle 8,5.716024,-72.935728,estimated
+e-carrera-19-con-avenida-de-las-americas-1,Carrera 19 con Avenida de Las Américas,5.822117,-73.037255,estimated
+e-carrera-19-con-calle-12-1,Carrera 19 con Calle 12,5.823549,-73.034916,estimated
+e-carrera-19-con-calle-15-1,Carrera 19 con Calle 15,5.824799,-73.032847,estimated
+e-carrera-1d-con-calle-17a-1,Carrera 1D con Calle 17A (Parque La Gruta),5.842247,-73.035971,estimated
+e-carrera-1d-con-calle-17a-2,Carrera 1D con Calle 17A (Parque La Gruta),5.842301,-73.036247,estimated
+e-carrera-1e-con-calle-17a-1,Carrera 1E con Calle 17A (Parque La Gruta),5.841534,-73.036174,estimated
+e-carrera-20-con-calle-10-1,Carrera 20 con Calle 10,5.718270,-72.936478,estimated
+e-carrera-20-con-calle-10-2,Carrera 20 con Calle 10,5.717949,-72.936491,estimated
+e-carrera-20-con-calle-14-1,Carrera 20 con Calle 14,5.823120,-73.033240,estimated
+e-carrera-20-con-calle-14-2,Carrera 20 con Calle 14 (Plaza de Mercado),5.721607,-72.933942,estimated
+e-carrera-20-con-calle-17-1,Carrera 20 con Calle 17,5.824645,-73.030810,estimated
+e-carrera-20-con-calle-17-2,Carrera 20 con Calle 17,5.825105,-73.030790,estimated
+e-carrera-20-con-calle-5-1,Carrera 20 con Calle 5,5.713870,-72.939688,estimated
+e-carrera-20-con-calle-7a-1,Carrera 20 con Calle 7A,5.715948,-72.937956,estimated
+e-carrera-20-con-calle-7a-2,Carrera 20 con Calle 7A,5.716271,-72.937940,estimated
+e-carrera-20-con-rotonda-del-ferrocarril-1,Carrera 20 con Rotonda del Ferrocarril,5.723687,-72.932314,estimated
+e-carrera-21-con-calle-11-1,Carrera 21 con Calle 11,5.821717,-73.034455,estimated
+e-carrera-21-con-calle-24-1,Carrera 21 con Calle 24,5.729983,-72.929165,estimated
+e-carrera-21-con-calle-24-2,Carrera 21 con Calle 24,5.729720,-72.929262,estimated
+e-carrera-21-con-calle-27-1,Carrera 21 con Calle 27,5.731171,-72.928333,estimated
+e-carrera-21-con-calle-28-1,Carrera 21 con Calle 28,5.733267,-72.927178,estimated
+e-carrera-21-con-calle-28-2,Carrera 21 con Calle 28,5.732991,-72.927230,estimated
+e-carrera-21-con-carrera-20a-1,Carrera 21 con Carrera 20A,5.732136,-72.927642,estimated
+e-carrera-21-con-transversal-26-1,Carrera 21 con Transversal 26,5.735945,-72.926807,estimated
+e-carrera-23-con-avenida-circunvalar-1,Carrera 23 con Avenida Circunvalar,5.824808,-73.026804,estimated
+e-carrera-23-con-calle-3-1,Carrera 23 con Calle 3,5.817862,-73.038214,estimated
+e-carrera-23-con-calle-4-1,Carrera 23 con Calle 4,5.714505,-72.941782,estimated
+e-carrera-23-con-calle-5-1,Carrera 23 con Calle 5,5.818176,-73.037593,estimated
+e-carrera-23-con-calle-8-1,Carrera 23 con Calle 8,5.819073,-73.036239,estimated
+e-carrera-23-con-via-pueblito-boyacense-1,Carrera 23 con Vía Pueblito Boyacense,5.826304,-73.023288,estimated
+e-carrera-24-con-calle-7a-1,Carrera 24 con Calle 7A,5.718019,-72.940306,estimated
+e-carrera-24-con-calle-8-1,Carrera 24 con Calle 8,5.718423,-72.939889,estimated
+e-carrera-25-con-calle-8-1,Carrera 25 con Calle 8,5.817494,-73.034931,estimated
+e-carrera-26-con-calle-11b-1,Carrera 26 con Calle 11B,5.723058,-72.938613,estimated
+e-carrera-26-con-calle-11b-2,Carrera 26 con Calle 11B,5.722926,-72.938448,estimated
+e-carrera-26-con-calle-5-1,Carrera 26 con Calle 5,5.715875,-72.943631,estimated
+e-carrera-26-con-calle-5a-1,Carrera 26 con Calle 5A,5.716203,-72.943352,estimated
+e-carrera-26-con-calle-5c-1,Carrera 26 con Calle 5C,5.716906,-72.942940,estimated
+e-carrera-26-con-calle-7-1,Carrera 26 con Calle 7,5.718102,-72.942291,estimated
+e-carrera-26-con-calle-7-2,Carrera 26 con Calle 7,5.717835,-72.942380,estimated
+e-carrera-26-con-calle-7a-1,Carrera 26 con Calle 7A,5.718648,-72.941819,estimated
+e-carrera-26-con-calle-9-1,Carrera 26 con Calle 9,5.720360,-72.940617,estimated
+e-carrera-26-con-calle-9-2,Carrera 26 con Calle 9,5.720099,-72.940719,estimated
+e-carrera-27-cerca-de-calle-6-sur-1,Carrera 27 con Calle 6 Sur,5.701089,-72.948160,estimated
+e-carrera-27-con-calle-2-1,Carrera 27 con Calle 2,5.712543,-72.945848,estimated
+e-carrera-27-con-calle-23a-1,Carrera 27 con Calle 23A,5.823216,-73.023200,estimated
+e-carrera-27-con-calle-6-sur-1,Carrera 27 con Calle 6 Sur,5.702660,-72.946912,estimated
+e-carrera-27-con-calle-6-sur-2,Carrera 27 con Calle 6 Sur,5.701593,-72.947351,estimated
+e-carrera-28-con-calle-12a-1,Carrera 28 con Calle 12A,5.817285,-73.030708,estimated
+e-carrera-28-con-calle-2g-1,Carrera 28 con Calle 2G,5.715233,-72.945511,estimated
+e-carrera-30-con-calle-12-1,Carrera 30 con Calle 12,5.816410,-73.030697,estimated
+e-carrera-30-con-calle-12-2,Carrera 30 con Calle 12,5.816131,-73.030726,estimated
+e-carrera-30-con-calle-13-1,Carrera 30 con Calle 13,5.725328,-72.940397,estimated
+e-carrera-30-con-calle-13-2,Carrera 30 con Calle 13,5.725594,-72.940307,estimated
+e-carrera-31-con-calle-15-1,Carrera 31 con Calle 15,5.816419,-73.027937,estimated
+e-carrera-32-con-calle-16-1,Carrera 32 con Calle 16,5.815264,-73.026304,estimated
+e-carrera-32-con-calle-9c-1,Carrera 32 con Calle 9C,5.813603,-73.029954,estimated
+e-carrera-35-con-calle-10-1,Carrera 35 con Calle 10,5.811410,-73.029284,estimated
+e-carrera-35-con-calle-12-1,Carrera 35 con Calle 12,5.811564,-73.028588,estimated
+e-carrera-35-con-calle-12-2,Carrera 35 con Calle 12,5.811715,-73.028353,estimated
+e-carrera-35-con-calle-13-1,Carrera 35 con Calle 13,5.811815,-73.027837,estimated
+e-carrera-35-con-calle-14-1,Carrera 35 con Calle 14,5.812215,-73.026882,estimated
+e-carrera-35-con-calle-14b-1,Carrera 35 con Calle 14B,5.812540,-73.025978,estimated
+e-carrera-35-con-calle-14b-2,Carrera 35 con Calle 14B,5.812747,-73.025791,estimated
+e-carrera-35-con-calle-3-1,Carrera 35 con Calle 3 (La Gran Plaza Real),5.809823,-73.032538,estimated
+e-carrera-35-con-calle-6b-1,Carrera 35 con Calle 6B,5.810646,-73.031662,estimated
+e-carrera-35-con-calle-9-1,Carrera 35 con Calle 9,5.810995,-73.030348,estimated
+e-carrera-35-con-transversal-37-1,Carrera 35 con Transversal 37,5.812912,-73.025400,estimated
+e-carrera-38-con-calle-13-1,Carrera 38 con Calle 13,5.809289,-73.026515,estimated
+e-carrera-38-con-calle-13-2,Carrera 38 con Calle 13,5.809147,-73.026755,estimated
+e-carrera-3a-con-calle-8-1,Carrera 3A con Calle 8,5.707079,-72.922938,estimated
+e-carrera-3a-con-calle-8-2,Carrera 3A con Calle 8,5.706800,-72.922957,estimated
+e-carrera-4-con-calle-1f-sur-1,Carrera 4 con Calle 1F Sur,5.697093,-72.924022,estimated
+e-carrera-40-con-calle-20a-1,Carrera 40 con Calle 20A,5.812387,-73.020500,estimated
+e-carrera-40-con-calle-21c-1,Carrera 40 con Calle 21C,5.811707,-73.018119,estimated
+e-carrera-40-con-calle-21c-2,Carrera 40 con Calle 21C,5.811702,-73.017839,estimated
+e-carrera-42-con-avenida-camilo-torres-1,Carrera 42 con Avenida Camilo Torres,5.809517,-73.015910,estimated
+e-carrera-42-con-avenida-camilo-torres-2,Carrera 42 con Avenida Camilo Torres,5.809683,-73.015743,estimated
+e-carrera-42-con-avenida-circunvalar-1,Carrera 42 con Avenida Circunvalar,5.804479,-73.039535,estimated
+e-carrera-42-con-avenida-de-las-americas-2,Carrera 42 con Avenida de Las Américas,5.807258,-73.027256,estimated
+e-carrera-42-con-calle-1-2,Carrera 42 con Calle 1,5.805591,-73.033854,estimated
+e-carrera-42-con-calle-1-3,Carrera 42 con Calle 1,5.806001,-73.032838,estimated
+e-carrera-42-con-calle-13-2,Carrera 42 con Calle 13,5.807391,-73.025863,estimated
+e-carrera-42-con-calle-14-2,Carrera 42 con Calle 14,5.807847,-73.024606,estimated
+e-carrera-42-con-calle-15-1,Carrera 42 con Calle 15,5.808261,-73.022795,estimated
+e-carrera-42-con-calle-15-2,Carrera 42 con Calle 15,5.808040,-73.022986,estimated
+e-carrera-42-con-calle-17-1,Carrera 42 con Calle 17,5.808535,-73.021546,estimated
+e-carrera-42-con-calle-18-1,Carrera 42 con Calle 18,5.808791,-73.020375,estimated
+e-carrera-42-con-calle-19-1,Carrera 42 con Calle 19,5.808720,-73.019901,estimated
+e-carrera-42-con-calle-2-oeste-1,Carrera 42 con Calle 2 Oeste,5.805435,-73.035356,estimated
+e-carrera-42-con-calle-20-1,Carrera 42 con Calle 20,5.809053,-73.019220,estimated
+e-carrera-42-con-calle-21-1,Carrera 42 con Calle 21,5.809309,-73.018127,estimated
+e-carrera-42-con-calle-21a-1,Carrera 42 con Calle 21A,5.809225,-73.017724,estimated
+e-carrera-42-con-calle-21c-1,Carrera 42 con Calle 21C,5.809542,-73.017025,estimated
+e-carrera-42-con-calle-3-1,Carrera 42 con Calle 3,5.806441,-73.030964,estimated
+e-carrera-42-con-calle-3-2,Carrera 42 con Calle 3,5.806092,-73.031690,estimated
+e-carrera-42-con-calle-5-w-1,Carrera 42 con Calle 5 W,5.804731,-73.037724,estimated
+e-carrera-42-con-calle-5a-1,Carrera 42 con Calle 5A,5.806581,-73.030285,estimated
+e-carrera-42-con-calle-7-1,Carrera 42 con Calle 7,5.806668,-73.029055,estimated
+e-carrera-42-con-carrera-36-1,Carrera 42 con Carrera 36,5.804983,-73.037415,estimated
+e-carrera-42-con-via-duitama-sogamoso-1,Carrera 42 con Vía Duitama - Sogamoso,5.808865,-73.013209,estimated
+e-carrera-43-con-calle-20-1,Carrera 43 con Calle 20,5.808087,-73.018289,estimated
+e-carrera-43-con-calle-21c-1,Carrera 43 con Calle 21C,5.809097,-73.016664,estimated
+e-carrera-44-con-calle-21-1,Carrera 44 con Calle 21,5.807647,-73.017325,estimated
+e-carrera-4a-con-calle-1-1,Carrera 4A con Calle 1,5.700342,-72.923908,estimated
+e-carrera-4a-con-calle-1b-sur-1,Carrera 4A con Calle 1B Sur,5.698107,-72.923572,estimated
+e-carrera-4a-con-calle-4-1,Carrera 4A con Calle 4,5.703104,-72.923856,estimated
+e-carrera-4a-con-calle-5-1,Carrera 4A con Calle 5,5.704130,-72.924058,estimated
+e-carrera-4a-con-calle-6-1,Carrera 4A con Calle 6,5.705310,-72.924702,estimated
+e-carrera-4a-con-diagonal-5-1,Carrera 4A con Diagonal 5,5.704382,-72.924119,estimated
+e-carrera-4c-cerca-de-calle-22-sur-1,Carrera 4C con Calle 22 Sur,5.700867,-72.926775,estimated
+e-carrera-4c-con-diagonal-5-1,Carrera 4C con Diagonal 5,5.703142,-72.925923,estimated
+e-carrera-5-con-calle-17a-1,Carrera 5 con Calle 17A,5.838028,-73.035496,estimated
+e-carrera-5c-con-calle-17a-1,Carrera 5C con Calle 17A,5.836866,-73.035647,estimated
+e-carrera-6-con-calle-18-1,Carrera 6 con Calle 18,5.836420,-73.034490,estimated
+e-carrera-7-con-calle-11-1,Carrera 7 con Calle 11,5.712251,-72.924259,estimated
+e-carrera-7-con-calle-13-1,Carrera 7 con Calle 13,5.713794,-72.923270,estimated
+e-carrera-7-con-calle-15-1,Carrera 7 con Calle 15,5.716699,-72.921929,estimated
+e-carrera-7-con-calle-20a-1,Carrera 7 con Calle 20A,5.720210,-72.918717,estimated
+e-carrera-7-con-calle-9-1,Carrera 7 con Calle 9,5.710556,-72.925586,estimated
+e-carrera-7-con-carrera-6b-1,Carrera 7 con Carrera 6B,5.834000,-73.040543,estimated
+e-carrera-7-con-carrera-7a-1,Carrera 7 con Carrera 7A,5.718073,-72.920645,estimated
+e-carrera-7a-con-calle-18-1,Carrera 7A con Calle 18,5.835381,-73.034306,estimated
+e-carrera-8-con-calle-11-1,Carrera 8 con Calle 11,5.832067,-73.040376,estimated
+e-carrera-8-con-calle-11-2,Carrera 8 con Calle 11,5.831864,-73.040573,estimated
+e-carrera-8-con-calle-14-1,Carrera 8 con Calle 14,5.833532,-73.038316,estimated
+e-carrera-8-con-calle-2-bis-1,Carrera 8 con Calle 2 Bis,5.706063,-72.931723,estimated
+e-carrera-8-con-calle-4-1,Carrera 8 con Calle 4,5.706691,-72.930838,estimated
+e-carrera-8-con-calle-4-2,Carrera 8 con Calle 4,5.706938,-72.930679,estimated
+e-carrera-8-con-calle-5-1,Carrera 8 con Calle 5,5.707341,-72.929869,estimated
+e-carrera-8-con-calle-5-2,Carrera 8 con Calle 5,5.707623,-72.929777,estimated
+e-carrera-9-con-avenida-el-sol-1,Carrera 9 con Avenida El Sol,5.709952,-72.928824,estimated
+e-carrera-9-con-calle-10-1,Carrera 9 con Calle 10,5.712580,-72.927143,estimated
+e-carrera-9-con-calle-12a-1,Carrera 9 con Calle 12A,5.832024,-73.039291,estimated
+e-carrera-9-con-calle-13-1,Carrera 9 con Calle 13,5.715008,-72.925348,estimated
+e-carrera-9-con-calle-15-1,Carrera 9 con Calle 15,5.717035,-72.924109,estimated
+e-carrera-9-con-calle-18-1,Carrera 9 con Calle 18,5.719401,-72.922759,estimated
+e-carrera-9-con-calle-19a-1,Carrera 9 con Calle 19A,5.721066,-72.921876,estimated
+e-carrera-9-con-calle-20a-1,Carrera 9 con Calle 20A,5.721664,-72.921464,estimated
+e-carrera-9-con-calle-22a-1,Carrera 9 con Calle 22A,5.723606,-72.920445,estimated
+e-carrera-9-con-calle-4-1,Carrera 9 con Calle 4,5.826073,-73.045163,estimated
+e-carrera-9-con-calle-9-1,Carrera 9 con Calle 9,5.711879,-72.927670,estimated
+e-carrera-9a-con-calle-15-1,Carrera 9A con Calle 15,5.831985,-73.037019,estimated
+e-carrera-9a-con-calle-19-1,Carrera 9A con Calle 19,5.721056,-72.922906,estimated
+e-carrera-9a-con-calle-3-1,Carrera 9A con Calle 3,5.825151,-73.045234,estimated
+e-cementerio-1,Cementerio,5.658126,-72.931882,estimated
+e-centro-1,Centro,5.831076,-73.034363,estimated
+e-cerca-de-calle-11-sur-1,Calle 11 Sur,5.699369,-72.949073,estimated
+e-cerca-de-calle-17-1,Barrio Bella Vista,5.846259,-73.040442,estimated
+e-cerca-de-calle-22-sur-1,Calle 22 Sur,5.694745,-72.927804,estimated
+e-cerca-de-calle-23a-1,Calle 23A,5.820524,-73.020052,estimated
+e-cerca-de-calle-29a-1,Calle 29A,5.731313,-72.921936,estimated
+e-cerca-de-calle-34-1,Calle 34,5.835226,-73.014742,estimated
+e-cerca-de-calle-34-2,Calle 34,5.833050,-73.015433,estimated
+e-cerca-de-calle-34-3,Calle 34,5.834232,-73.014633,estimated
+e-cerca-de-calle-34-4,Calle 34,5.834870,-73.014389,estimated
+e-cerca-de-calle-9-1,Calle 9,5.718975,-72.909844,estimated
+e-cerca-de-calle-9-2,Calle 9,5.718251,-72.907424,estimated
+e-cerca-de-calle-9-3,Calle 9,5.720680,-72.908541,estimated
+e-cerca-de-calle-9-4,Calle 9,5.721625,-72.910910,estimated
+e-cerca-de-calle-9-5,Calle 9,5.722229,-72.913444,estimated
+e-cerca-de-calle-9-6,Calle 9,5.722707,-72.915536,estimated
+e-cerca-de-carrera-16-1,Carrera 16,5.838616,-73.015982,estimated
+e-cerca-de-carrera-16-2,Carrera 16,5.837188,-73.016500,estimated
+e-cerca-de-carrera-16-3,Carrera 16,5.837074,-73.016006,estimated
+e-cerca-de-carrera-1a-1,Barrio Bella Vista,5.846387,-73.037654,estimated
+e-cerca-de-carrera-4-1,Carrera 4,5.694071,-72.924653,estimated
+e-cerca-de-carrera-4-2,Carrera 4,5.694611,-72.921559,estimated
+e-cerca-de-carrera-4-3,Carrera 4,5.693381,-72.927792,estimated
+e-cerca-de-diagonal-13-1,Sector Alcaparral,5.746499,-72.940378,estimated
+e-cerca-de-diagonal-16-1,Diagonal 16,5.852936,-73.026145,estimated
+e-cerca-de-diagonal-16-2,Diagonal 16,5.852644,-73.026194,estimated
+e-cerca-de-diagonal-16-3,Diagonal 16,5.852451,-73.027371,estimated
+e-cerca-de-diagonal-16-4,Diagonal 16,5.851812,-73.027338,estimated
+e-cerca-de-transversal-11-1,Transversal 11,5.838266,-73.021568,estimated
+e-cerca-de-transversal-11-2,Transversal 11,5.838660,-73.022554,estimated
+e-cerca-de-transversal-11-3,Transversal 11,5.840314,-73.022987,estimated
+e-cerca-de-transversal-11-4,Transversal 11,5.840896,-73.023045,estimated
+e-cerca-de-transversal-5-1,Transversal 5,5.840274,-73.025873,estimated
+e-cerca-de-transversal-5-2,Transversal 5,5.840114,-73.025035,estimated
+e-cerca-de-via-bonza-la-trinidad-1,Vía a La Trinidad,5.815179,-73.074101,estimated
+e-cerca-de-via-duitama-sogamoso-1,Sector Santa Teresa,5.791468,-72.994664,estimated
+e-cerca-de-via-pueblito-boyacense-1,Sector Pueblito Boyacense,5.823089,-73.018636,estimated
+e-cerca-de-via-pueblito-boyacense-2,Vía Pueblito Boyacense,5.820495,-73.018002,estimated
+e-cerca-de-via-santa-rosa-de-viterbo-duitama-1,Vía a Santa Rosa,5.839884,-73.021042,estimated
+e-cerca-de-via-santa-rosa-de-viterbo-duitama-2,Vía a Santa Rosa,5.839825,-73.013540,estimated
+e-cerca-de-via-santa-rosa-de-viterbo-duitama-3,Vía a Santa Rosa,5.839246,-73.014618,estimated
+e-cerca-de-via-santa-rosa-de-viterbo-duitama-4,Vía a Santa Rosa,5.840727,-73.012649,estimated
+e-cerca-de-via-santa-rosa-de-viterbo-duitama-5,Vía a Santa Rosa,5.842954,-73.011348,estimated
+e-cerca-de-via-santa-rosa-de-viterbo-duitama-6,Vía a Santa Rosa,5.840648,-73.021383,estimated
+e-cerca-de-via-santa-rosa-de-viterbo-duitama-7,Vía a Santa Rosa,5.840759,-73.021220,estimated
+e-cerro-pino-1,Cerro Pino,5.828028,-73.049554,estimated
+e-cerro-pino-2,Cerro Pino,5.826945,-73.047119,estimated
+e-ciudadela-industrial-1,Ciudadela Industrial,5.793314,-73.065760,estimated
+e-ciudadela-industrial-2,Ciudadela Industrial,5.794058,-73.063720,estimated
+e-colegio-san-diego-1,Colegio San Diego,5.837674,-73.039718,estimated
+e-colegio-seminario-1,Colegio Seminario,5.831940,-73.037734,estimated
+e-colegio-seminario-2,Colegio Seminario,5.832620,-73.037277,estimated
+e-coservicios-1,Coservicios,5.697441,-72.947362,estimated
+e-coservicios-2,Coservicios,5.696039,-72.945249,estimated
+e-diagonal-13-1,Diagonal 13 - Alcaparral,5.743626,-72.941715,estimated
+e-diagonal-13-2,Diagonal 13 - Alcaparral,5.742561,-72.940962,estimated
+e-diagonal-13-cerca-de-transversal-25-1,Diagonal 13 con Transversal 25,5.735274,-72.937059,estimated
+e-diagonal-13-cerca-de-transversal-25-2,Diagonal 13 con Transversal 25,5.735420,-72.937055,estimated
+e-diagonal-13-cerca-de-via-a-nobsa-1,Diagonal 13 con Vía a Nobsa,5.737693,-72.938336,estimated
+e-diagonal-13-cerca-de-via-a-nobsa-2,Diagonal 13 con Vía a Nobsa,5.737821,-72.938322,estimated
+e-diagonal-13-cerca-de-via-a-nobsa-3,Diagonal 13 - Alcaparral,5.740209,-72.939615,estimated
+e-diagonal-13-cerca-de-via-a-nobsa-4,Diagonal 13 - Alcaparral,5.739924,-72.939543,estimated
+e-diagonal-13-con-carrera-23-1,Diagonal 13 con Carrera 23,5.725381,-72.933501,estimated
+e-diagonal-13-con-carrera-25a-1,Diagonal 13 con Carrera 25A,5.727851,-72.934153,estimated
+e-diagonal-13-con-carrera-25a-2,Diagonal 13 con Carrera 25A,5.727608,-72.934011,estimated
+e-diagonal-13-con-carrera-27-1,Diagonal 13 con Carrera 27,5.730325,-72.934484,estimated
+e-diagonal-13-con-carrera-31-1,Diagonal 13 con Carrera 31,5.730890,-72.934655,estimated
+e-diagonal-13-con-transversal-25-1,Diagonal 13 con Transversal 25,5.733365,-72.935759,estimated
+e-diagonal-13-con-transversal-25-2,Diagonal 13 con Transversal 25,5.733220,-72.935519,estimated
+e-diagonal-13a-con-carrera-14-1,Diagonal 13A con Carrera 14,5.718318,-72.929759,estimated
+e-diagonal-13a-con-carrera-16a-1,Diagonal 13A con Carrera 16A,5.720416,-72.930882,estimated
+e-diagonal-14-con-carrera-24-1,Diagonal 14 con Carrera 24,5.819721,-73.034080,estimated
+e-diagonal-15-con-avenida-san-martin-1,Diagonal 15 con Avenida San Martín,5.722276,-72.929826,estimated
+e-diagonal-15-con-carrera-15-1,Diagonal 15 con Carrera 15,5.720036,-72.928902,estimated
+e-diagonal-15-con-carrera-16-1,Diagonal 15 con Carrera 16,5.720634,-72.929009,estimated
+e-diagonal-16-1,Diagonal 16,5.844120,-73.026703,estimated
+e-diagonal-16-2,Diagonal 16,5.846830,-73.026476,estimated
+e-diagonal-16-3,Diagonal 16,5.846456,-73.026585,estimated
+e-diagonal-16-4,Diagonal 16,5.843902,-73.026848,estimated
+e-diagonal-16-cerca-de-carrera-5-1,Diagonal 16 con Carrera 5,5.838996,-73.028471,estimated
+e-diagonal-16-cerca-de-carrera-5-2,Diagonal 16 con Carrera 5,5.839018,-73.028544,estimated
+e-diagonal-16-cerca-de-transversal-5-1,Diagonal 16 con Transversal 5,5.841651,-73.027857,estimated
+e-diagonal-16-cerca-de-transversal-5-2,Diagonal 16 con Transversal 5,5.841567,-73.027970,estimated
+e-diagonal-16-con-avenida-circunvalar-2,Diagonal 16 con Avenida Circunvalar,5.833929,-73.029788,estimated
+e-diagonal-16-con-calle-20-1,Diagonal 16 con Calle 20,5.724932,-72.928966,estimated
+e-diagonal-16-con-calle-21-1,Diagonal 16 con Calle 21,5.726639,-72.928926,estimated
+e-diagonal-16-con-calle-22-2,Diagonal 16 con Calle 22,5.727558,-72.928957,estimated
+e-diagonal-16-con-calle-22a-1,Diagonal 16 con Calle 22A,5.727732,-72.928913,estimated
+e-diagonal-16-con-carrera-20a-1,Diagonal 16 con Carrera 20A,5.729095,-72.929334,estimated
+e-diagonal-16-con-transversal-19-1,Diagonal 16 con Transversal 19,5.723853,-72.929133,estimated
+e-diagonal-16-con-transversal-5a-1,Diagonal 16 con Transversal 5A,5.836370,-73.029255,estimated
+e-diagonal-16-con-transversal-5a-2,Diagonal 16 con Transversal 5A,5.836649,-73.029229,estimated
+e-diagonal-18a-con-calle-19-1,Diagonal 18A con Calle 19,5.825310,-73.029091,estimated
+e-diagonal-20-con-calle-21-2,Diagonal 20 con Calle 21,5.825929,-73.026825,estimated
+e-diagonal-20-con-carrera-22a-1,Diagonal 20 con Carrera 22A,5.824980,-73.026949,estimated
+e-diagonal-20-con-rotonda-san-jose-1,Diagonal 20 con Rotonda San José,5.824177,-73.027171,estimated
+e-diagonal-5-con-transversal-4a-1,Diagonal 5 con Transversal 4A,5.704120,-72.924647,estimated
+e-diagonal-6c-con-transversal-6-1,Diagonal 6C con Transversal 6,5.706099,-72.926776,estimated
+e-el-cargua-1,El Cargua,5.826069,-73.048762,estimated
+e-el-cargua-2,El Cargua,5.825484,-73.049592,estimated
+e-el-progreso-1,El Progreso,5.831147,-73.044886,estimated
+e-el-recreo-1,El Recreo,5.822108,-73.044078,estimated
+e-guadalupe-1,Guadalupe,5.800670,-73.027421,estimated
+e-higueras-1,Higueras,5.806381,-73.036551,estimated
+e-higueras-2,Higueras,5.805300,-73.038490,estimated
+e-juan-grande-1,Juan Grande,5.806189,-73.018069,estimated
+e-juan-grande-2,Juan Grande,5.807616,-73.018916,estimated
+e-juan-grande-3,Juan Grande,5.808313,-73.016452,estimated
+e-la-esperanza-1,La Esperanza,5.808413,-73.024882,estimated
+e-la-esperanza-2,La Esperanza,5.786454,-72.996718,estimated
+e-la-frontera-1,La Frontera,5.847711,-73.014625,estimated
+e-la-gruta-1,La Gruta,5.841548,-73.036730,estimated
+e-la-tolva-1,La Tolva,5.758900,-72.887760,estimated
+e-la-trinidad-1,La Trinidad,5.825484,-73.077895,estimated
+e-limites-aquitania-1,Límites Aquitania,5.582891,-72.810962,estimated
+e-limites-aquitania-2,Límites Aquitania,5.582399,-72.810208,estimated
+e-magdalena-1,Magdalena,5.714681,-72.944259,estimated
+e-morca-1,Morcá,5.720548,-72.890611,estimated
+e-once-de-mayo-1,Once de Mayo,5.848076,-73.035965,estimated
+e-pinares-de-san-luis-1,Pinares de San Luis,5.739226,-72.911716,estimated
+e-plaza-de-mercado-1,Plaza de Mercado,5.721206,-72.932093,estimated
+e-plaza-de-mercado-2,Plaza de Mercado,5.719750,-72.933349,estimated
+e-postobon-1,Postobón,5.808806,-73.028639,estimated
+e-prado-norte-1,Prado Norte,5.736707,-72.923166,estimated
+e-prado-norte-2,Prado Norte,5.735787,-72.926918,estimated
+e-primero-de-mayo-1,Primero de Mayo,5.819918,-73.042107,estimated
+e-pueblito-boyacense-1,Pueblito Boyacense,5.825003,-73.018864,estimated
+e-puente-pesca-1,Puente Pesca,5.712507,-72.929408,estimated
+e-puente-pesca-2,Puente Pesca,5.713237,-72.930128,estimated
+e-reforma-1,Reforma,5.690202,-72.917174,estimated
+e-rotonda-del-ferrocarril-con-diagonal-13-1,Rotonda del Ferrocarril con Diagonal 13,5.724442,-72.932598,estimated
+e-rotonda-del-ferrocarril-con-via-a-nobsa-1,Rotonda del Ferrocarril con Vía a Nobsa,5.724263,-72.931720,estimated
+e-rotonda-tibasosa-con-via-duitama-sogamoso-1,Rotonda Tibasosa con Vía Duitama - Sogamoso,5.795393,-72.996765,estimated
+e-san-antonio-norte-1,San Antonio Norte,5.841459,-73.022969,estimated
+e-san-antonio-norte-2,San Antonio Norte,5.843291,-73.020299,estimated
+e-san-cayetano-1,San Cayetano,5.812344,-73.020645,estimated
+e-san-luis-1,San Luis,5.837869,-73.017301,estimated
+e-san-luis-2,San Luis,5.844966,-73.009702,estimated
+e-san-pedro-1,San Pedro,5.868767,-73.028176,estimated
+e-san-pedro-2,San Pedro,5.864297,-73.031500,estimated
+e-santa-lucia-1,Santa Lucía,5.825590,-73.043629,estimated
+e-simon-bolivar-1,Simón Bolívar,5.809604,-73.022250,estimated
+e-sirata-1,Siratá,5.849917,-73.044741,estimated
+e-sugamuxi-1,Sugamuxi,5.705333,-72.927662,estimated
+e-terminal-de-transportes-1,Terminal de Transportes,5.807448,-73.031258,estimated
+e-tocogua-1,Tocogua,5.817998,-73.005844,estimated
+e-toscana-1,Toscana,5.723793,-72.942524,estimated
+e-transversal-10-con-carrera-26-1,Transversal 10 con Carrera 26,5.818334,-73.032631,estimated
+e-transversal-10-con-carrera-26-2,Transversal 10 con Carrera 26,5.818117,-73.032091,estimated
+e-transversal-11-con-calle-20-1,Transversal 11 con Calle 20,5.829724,-73.030223,estimated
+e-transversal-11-con-calle-23-1,Transversal 11 con Calle 23,5.832296,-73.028811,estimated
+e-transversal-11-con-calle-24-1,Transversal 11 con Calle 24,5.836766,-73.022734,estimated
+e-transversal-11-con-carrera-8-1,Transversal 11 con Carrera 8,5.836712,-73.023105,estimated
+e-transversal-15-con-avenida-circunvalar-1,Transversal 15 con Avenida Circunvalar,5.834767,-73.026332,estimated
+e-transversal-15-con-transversal-11-1,Transversal 15 con Transversal 11,5.835889,-73.024874,estimated
+e-transversal-20-con-avenida-camilo-torres-1,Transversal 20 con Avenida Camilo Torres,5.816403,-73.019434,estimated
+e-transversal-20-con-calle-22-1,Transversal 20 con Calle 22,5.826860,-73.026669,estimated
+e-transversal-20-con-carrera-37-1,Transversal 20 con Carrera 37,5.815787,-73.018425,estimated
+e-transversal-20-con-diagonal-16-1,Transversal 20 con Diagonal 16,5.724445,-72.929164,estimated
+e-transversal-27-con-calle-27a-1,Transversal 27 con Calle 27A,5.735714,-72.930541,estimated
+e-transversal-27-con-via-a-nobsa-1,Transversal 27 con Vía a Nobsa,5.734659,-72.933162,estimated
+e-transversal-37-con-carrera-37-1,Transversal 37 con Carrera 37,5.812704,-73.023416,estimated
+e-transversal-37-con-carrera-37-2,Transversal 37 con Carrera 37,5.812751,-73.024199,estimated
+e-transversal-4-con-calle-8-1,Transversal 4 con Calle 8,5.709348,-72.926340,estimated
+e-transversal-4-con-calle-8-2,Transversal 4 con Calle 8,5.708828,-72.925790,estimated
+e-transversal-4-con-carrera-4a-1,Transversal 4 con Carrera 4A,5.706621,-72.925231,estimated
+e-transversal-4-con-carrera-4a-2,Transversal 4 con Carrera 4A,5.707858,-72.925296,estimated
+e-transversal-4-con-diagonal-5-1,Transversal 4 con Diagonal 5,5.703962,-72.925228,estimated
+e-transversal-4-con-diagonal-6a-1,Transversal 4 con Diagonal 6A,5.705597,-72.925860,estimated
+e-transversal-5-con-transversal-5a-1,Transversal 5 con Transversal 5A,5.838128,-73.026999,estimated
+e-transversal-5a-con-diagonal-16-1,Transversal 5A con Diagonal 16,5.836583,-73.029130,estimated
+e-transversal-5a-con-transversal-5-1,Transversal 5A con Transversal 5,5.837852,-73.027047,estimated
+e-transversal-6-con-diagonal-6f-1,Transversal 6 con Diagonal 6F,5.707588,-72.927146,estimated
+e-transversal-7-con-carrera-4c-1,Transversal 7 con Carrera 4C,5.703402,-72.926008,estimated
+e-transversal-7-con-carrera-5d-1,Transversal 7 con Carrera 5D,5.705825,-72.927861,estimated
+e-transversal-7-con-carrera-5d-2,Transversal 7 con Carrera 5D,5.705599,-72.927695,estimated
+e-transversal-7-con-carrera-7-1,Transversal 7 con Carrera 7,5.708141,-72.928717,estimated
+e-transversal-7-con-carrera-8-1,Transversal 7 con Carrera 8,5.708475,-72.928873,estimated
+e-transversal-7-con-diagonal-6f-1,Transversal 7 con Diagonal 6F,5.707342,-72.928394,estimated
+e-uptc-1,UPTC,5.704942,-72.939469,estimated
+e-urbanizacion-paraiso-1,Urbanización Paraíso,5.762934,-73.057938,estimated
+e-via-a-corrales-con-calle-67-1,Vía a Corrales con Calle 67,5.757986,-72.892618,estimated
+e-via-a-corrales-con-calle-69-1,Vía a Corrales con Calle 69,5.758335,-72.888802,estimated
+e-via-a-corrales-con-carrera-11-1,Vía a Corrales con Carrera 11,5.757748,-72.893631,estimated
+e-via-a-corrales-con-carrera-11a-1,Vía a Corrales con Carrera 11A,5.757254,-72.899652,estimated
+e-via-a-corrales-con-carrera-11a-2,Vía a Corrales con Carrera 11A,5.757457,-72.899318,estimated
+e-via-a-corrales-con-glorieta-gustavo-jimenez-1,Vía a Corrales con Glorieta Gustavo Jiménez (Colegio Gustavo Jiménez),5.758265,-72.905861,estimated
+e-via-a-firavitoba-1,Vía a Firavitoba - El Cortejo,5.681700,-72.954305,estimated
+e-via-a-firavitoba-2,Vía a Firavitoba - El Cortejo,5.681259,-72.954912,estimated
+e-via-a-firavitoba-3,Vía a Firavitoba - Vanegas,5.665650,-72.967451,estimated
+e-via-a-firavitoba-4,Vía a Firavitoba - Vanegas,5.665700,-72.966663,estimated
+e-via-a-firavitoba-cerca-de-calle-40-sur-1,Vía a Firavitoba - Fuente Flores,5.677230,-72.958545,estimated
+e-via-a-firavitoba-cerca-de-via-al-aeropuerto-1,Vía a Firavitoba - Campestre Quintas de Astorga,5.669905,-72.963521,estimated
+e-via-a-firavitoba-con-calle-13-sur-1,Vía a Firavitoba con Calle 13 Sur,5.691465,-72.944995,estimated
+e-via-a-firavitoba-con-calle-14-sur-1,Vía a Firavitoba con Calle 14 Sur,5.690478,-72.945980,estimated
+e-via-a-firavitoba-con-calle-15-sur-1,Vía a Firavitoba con Calle 15 Sur,5.689963,-72.946340,estimated
+e-via-a-firavitoba-con-calle-19-sur-1,Vía a Firavitoba con Calle 19 Sur,5.695142,-72.941937,estimated
+e-via-a-firavitoba-con-calle-19-sur-2,Vía a Firavitoba con Calle 19 Sur,5.695398,-72.941823,estimated
+e-via-a-firavitoba-con-calle-22-sur-1,Vía a Firavitoba con Calle 22 Sur,5.686925,-72.948994,estimated
+e-via-a-firavitoba-con-calle-23-a-sur-1,Vía a Firavitoba con Calle 23A Sur,5.685209,-72.950650,estimated
+e-via-a-firavitoba-con-calle-23-a-sur-2,Vía a Firavitoba con Calle 23A Sur,5.685453,-72.950513,estimated
+e-via-a-firavitoba-con-calle-40-sur-1,Vía a Firavitoba con Calle 40 Sur,5.675105,-72.959891,estimated
+e-via-a-firavitoba-con-via-al-aeropuerto-1,Vía a Firavitoba con Vía al aeropuerto,5.672327,-72.962278,estimated
+e-via-a-la-trinidad-becerras-1,Vía a la Trinidad Becerras,5.826187,-73.063536,estimated
+e-via-a-la-trinidad-becerras-2,Vía a la Trinidad Becerras - San Lorenzo,5.827877,-73.069168,estimated
+e-via-a-la-trinidad-becerras-3,Vía a la Trinidad Becerras,5.827392,-73.066620,estimated
+e-via-a-la-trinidad-becerras-cerca-de-via-madrona-1,Vía a la Trinidad Becerras - Trinidad,5.827782,-73.072678,estimated
+e-via-a-la-trinidad-becerras-con-via-a-las-canteras-1,Vía a la Trinidad Becerras con Vía a las Canteras,5.828716,-73.058367,estimated
+e-via-a-la-trinidad-becerras-con-via-a-las-canteras-2,Vía a la Trinidad Becerras con Vía a las Canteras,5.828531,-73.058557,estimated
+e-via-a-la-trinidad-becerras-con-via-duitama-charala-1,Vía a la Trinidad Becerras con Vía Duitama - Charalá,5.833072,-73.052897,estimated
+e-via-a-la-trinidad-becerras-con-via-madrona-1,Vía a la Trinidad Becerras con Vía Madrona,5.826105,-73.076692,estimated
+e-via-a-nobsa-1,Vía a Nobsa - Alcaparral,5.741955,-72.935256,estimated
+e-via-a-nobsa-2,Vía a Nobsa - Alcaparral,5.747634,-72.936884,estimated
+e-via-a-nobsa-cerca-de-diagonal-13-1,Vía a Nobsa - Alcaparral,5.739406,-72.935228,estimated
+e-via-a-nobsa-cerca-de-diagonal-13-2,Vía a Nobsa con Diagonal 13,5.726923,-72.932076,estimated
+e-via-a-nobsa-cerca-de-transversal-27-1,Vía a Nobsa - Alcaparral,5.736927,-72.934220,estimated
+e-via-a-nobsa-cerca-de-via-duitama-sogamoso-1,Vía a Nobsa - Galeras,5.750602,-72.938459,estimated
+e-via-a-nobsa-con-diagonal-14-1,Vía a Nobsa con Diagonal 14,5.755482,-72.939197,estimated
+e-via-a-nobsa-con-transversal-22-1,Vía a Nobsa con Transversal 22,5.730468,-72.932572,estimated
+e-via-a-nobsa-con-transversal-26-1,Vía a Nobsa con Transversal 26,5.734214,-72.933129,estimated
+e-via-al-pantano-cerca-de-via-paipa-duitama-1,Vía al Pantano - Altos de Surba y Bonza,5.794452,-73.042909,estimated
+e-via-al-pantano-cerca-de-via-paipa-duitama-2,Vía al Pantano - Altos de Surba y Bonza,5.790055,-73.047682,estimated
+e-via-al-pantano-cerca-de-via-paipa-duitama-3,Vía al Pantano - Altos de Surba y Bonza,5.789207,-73.048359,estimated
+e-via-al-pantano-cerca-de-via-paipa-duitama-4,Vía al Pantano - Altos de Surba y Bonza,5.793939,-73.043721,estimated
+e-via-al-pantano-con-via-al-pantano-de-vargas-1,Vía al Pantano con Vía al Pantano de Vargas,5.784021,-73.051983,estimated
+e-via-al-pantano-con-via-paipa-duitama-1,Vía al Pantano con Vía a Paipa,5.800467,-73.041901,estimated
+e-via-al-pantano-de-vargas-1,Vía al Pantano de Vargas - Vereda San Lorenzo de Abajo,5.777963,-73.053839,estimated
+e-via-al-pantano-de-vargas-2,Vía al Pantano de Vargas - Vereda San Lorenzo de Abajo,5.773308,-73.051527,estimated
+e-via-al-pantano-de-vargas-3,Vía al Pantano de Vargas - El Paraíso,5.767989,-73.054594,estimated
+e-via-al-pantano-de-vargas-4,Vía al Pantano de Vargas - El Paraíso,5.768094,-73.054404,estimated
+e-via-al-pantano-de-vargas-5,Vía al Pantano de Vargas - Vereda San Lorenzo de Abajo,5.773511,-73.051159,estimated
+e-via-al-pantano-de-vargas-6,Vía al Pantano de Vargas - Vereda San Lorenzo de Abajo,5.778549,-73.053591,estimated
+e-via-al-pantano-de-vargas-con-via-al-pantano-1,Vía al Pantano de Vargas con Vía al Pantano,5.783740,-73.051986,estimated
+e-via-bonza-la-trinidad-1,Vía a La Trinidad - Vereda San Lorenzo,5.800832,-73.062005,estimated
+e-via-bonza-la-trinidad-2,Vía a La Trinidad - Vereda San Lorenzo,5.807169,-73.063544,estimated
+e-via-bonza-la-trinidad-3,Vía a La Trinidad - Vereda San Lorenzo,5.808083,-73.069130,estimated
+e-via-bonza-la-trinidad-4,Vía a La Trinidad,5.807318,-73.072432,estimated
+e-via-bonza-la-trinidad-5,Vía a La Trinidad - Vereda San Lorenzo,5.808652,-73.066824,estimated
+e-via-bonza-la-trinidad-6,Vía a La Trinidad - Vereda San Lorenzo,5.805219,-73.062985,estimated
+e-via-bonza-la-trinidad-7,Vía a La Trinidad - Vereda San Lorenzo,5.799018,-73.061874,estimated
+e-via-bonza-la-trinidad-cerca-de-via-madrona-1,Vía a La Trinidad con Vía Madrona,5.811299,-73.072218,estimated
+e-via-bonza-la-trinidad-cerca-de-via-madrona-2,Vía a La Trinidad con Vía Madrona,5.813051,-73.075063,estimated
+e-via-bonza-la-trinidad-cerca-de-via-turistica-1,Vía a La Trinidad - Trinidad,5.820071,-73.075903,estimated
+e-via-bonza-la-trinidad-cerca-de-via-turistica-2,Vía a La Trinidad - Trinidad,5.819429,-73.075883,estimated
+e-via-bonza-la-trinidad-con-carrera-3a-1,Vía a La Trinidad con Carrera 3A,5.794257,-73.060854,estimated
+e-via-bonza-la-trinidad-con-carrera-3a-2,Vía a La Trinidad con Carrera 3A,5.794489,-73.061005,estimated
+e-via-bonza-la-trinidad-con-via-paipa-duitama-1,Vía a La Trinidad con Vía a Paipa,5.789640,-73.059094,estimated
+e-via-cuitiva-el-crucero-1,Vía a Cuítiva - El Crucero,5.618504,-72.914378,estimated
+e-via-cuitiva-el-crucero-2,Vía a Cuítiva - El Crucero,5.618743,-72.912381,estimated
+e-via-duitama-charala-con-calle-4-1,Vía Duitama - Charalá con Calle 4,5.828447,-73.050118,estimated
+e-via-duitama-charala-con-carrera-1-1,Vía Duitama - Charalá con Carrera 1,5.831935,-73.050697,estimated
+e-via-duitama-charala-con-via-a-la-trinidad-becerras-1,Vía Duitama - Charalá con Vía a la Trinidad Becerras,5.833084,-73.052658,estimated
+e-via-duitama-charala-con-via-duitama-charala-1,Vía Duitama - Charalá con Vía Duitama - Charalá,5.829434,-73.050120,estimated
+e-via-duitama-sogamoso-1,Vía Duitama - Sogamoso,5.799541,-73.001302,estimated
+e-via-duitama-sogamoso-2,Vía Duitama - Sogamoso,5.803880,-73.005752,estimated
+e-via-duitama-sogamoso-3,Vía Duitama - Sogamoso,5.804272,-73.006408,estimated
+e-via-duitama-sogamoso-4,Vía Duitama - Sogamoso,5.800260,-73.002271,estimated
+e-via-duitama-sogamoso-cerca-de-carrera-40a-1,Vía Duitama - Sogamoso - Tocogua,5.807954,-73.010754,estimated
+e-via-duitama-sogamoso-cerca-de-via-salitre-mina-san-antonio-1,Vía Duitama - Sogamoso - Santa Teresa,5.793543,-72.991415,estimated
+e-via-duitama-sogamoso-con-carrera-42-1,Vía Duitama - Sogamoso con Carrera 42,5.808950,-73.012879,estimated
+e-via-duitama-sogamoso-con-rotonda-tibasosa-1,Vía Duitama - Sogamoso con Rotonda Tibasosa,5.795273,-72.997298,estimated
+e-via-madrona-cerca-de-via-bonza-la-trinidad-1,Vía Madrona - Trinidad,5.822271,-73.072559,estimated
+e-via-madrona-cerca-de-via-bonza-la-trinidad-2,Vía Madrona - Trinidad,5.817697,-73.071892,estimated
+e-via-madrona-cerca-de-via-bonza-la-trinidad-3,Vía Madrona - Trinidad,5.817243,-73.072350,estimated
+e-via-madrona-cerca-de-via-bonza-la-trinidad-4,Vía Madrona - Trinidad,5.822464,-73.072665,estimated
+e-via-paipa-duitama-1,Vía a Paipa - Sofasa,5.788634,-73.076666,estimated
+e-via-paipa-duitama-2,Vía a Paipa - Sofasa,5.787076,-73.082618,estimated
+e-via-paipa-duitama-3,Vía a Paipa,5.785765,-73.088611,estimated
+e-via-paipa-duitama-4,Vía a Paipa - Sofasa,5.786200,-73.084697,estimated
+e-via-paipa-duitama-5,Vía a Paipa - Sofasa,5.788124,-73.078828,estimated
+e-via-paipa-duitama-6,Vía a Paipa - Sofasa,5.788649,-73.072700,estimated
+e-via-paipa-duitama-7,Vía a Paipa - Altos de Surba y Bonza,5.789996,-73.054233,estimated
+e-via-paipa-duitama-cerca-de-carrera-1a-1,Vía a Paipa - San Lorenzo de Abajo,5.788961,-73.070498,estimated
+e-via-paipa-duitama-cerca-de-carrera-1a-2,Vía a Paipa - Ciudadela Industrial de Duitama,5.788985,-73.066533,estimated
+e-via-paipa-duitama-cerca-de-via-al-pantano-1,Vía a Paipa - Altos de Surba y Bonza,5.791708,-73.048317,estimated
+e-via-paipa-duitama-cerca-de-via-al-pantano-10,Vía a Paipa - Altos de Surba y Bonza,5.792470,-73.047029,estimated
+e-via-paipa-duitama-cerca-de-via-al-pantano-11,Vía a Paipa - Altos de Surba y Bonza,5.790447,-73.052712,estimated
+e-via-paipa-duitama-cerca-de-via-al-pantano-2,Vía a Paipa - Altos de Surba y Bonza,5.795196,-73.043394,estimated
+e-via-paipa-duitama-cerca-de-via-al-pantano-3,Vía a Paipa - Higueras,5.802647,-73.041549,estimated
+e-via-paipa-duitama-cerca-de-via-al-pantano-9,Vía a Paipa - El Diamante,5.796847,-73.043425,estimated
+e-via-paipa-duitama-con-carrera-42-1,Vía a Paipa con Carrera 42,5.804161,-73.039727,estimated
+e-via-paipa-duitama-con-via-al-pantano-2,Vía a Paipa con Vía al Pantano,5.799999,-73.042107,estimated
+e-via-paipa-duitama-con-via-bonza-la-trinidad-1,Vía a Paipa con Vía a La Trinidad,5.789311,-73.060366,estimated
+e-via-paipa-duitama-con-via-bonza-la-trinidad-2,Vía a Paipa con Vía a La Trinidad,5.789593,-73.058866,estimated
+e-via-pueblito-boyacense-cerca-de-carrera-26-1,Vía Pueblito Boyacense - Pueblito Boyacense,5.825405,-73.021237,estimated
+e-via-rural-1,Barrio La Gruta,5.858869,-73.026075,estimated
+e-via-rural-10,Sector Milagro y Playita,5.684052,-72.919644,estimated
+e-via-rural-11,Sector El Resbalón,5.677778,-72.919504,estimated
+e-via-rural-12,Sector El Resbalón,5.678188,-72.919195,estimated
+e-via-rural-13,Sector Milagro y Playita,5.684548,-72.919782,estimated
+e-via-rural-14,Sector Milagro y Playita,5.688157,-72.924188,estimated
+e-via-rural-15,Sector Milagro y Playita,5.690269,-72.917307,estimated
+e-via-rural-17,Sector Milagro y Playita,5.688866,-72.928772,estimated
+e-via-rural-18,Sector Milagro y Playita,5.684127,-72.931818,estimated
+e-via-rural-19,Sector Milagro y Playita,5.681350,-72.930823,estimated
+e-via-rural-2,Sector El Roble,5.864680,-73.027742,estimated
+e-via-rural-20,Sector El Resbalón,5.676607,-72.931772,estimated
+e-via-rural-21,Sector El Resbalón,5.671222,-72.930679,estimated
+e-via-rural-22,Sector El Papayo,5.665554,-72.929255,estimated
+e-via-rural-23,Sector El Junes,5.662244,-72.933541,estimated
+e-via-rural-24,Sector El Junes,5.662083,-72.933634,estimated
+e-via-rural-25,Sector El Papayo,5.665341,-72.928978,estimated
+e-via-rural-26,Sector El Resbalón,5.670922,-72.930279,estimated
+e-via-rural-28,Sector Milagro y Playita,5.681280,-72.930013,estimated
+e-via-rural-29,Sector Milagro y Playita,5.683247,-72.932352,estimated
+e-via-rural-3,Sector El Roble,5.864566,-73.027788,estimated
+e-via-rural-30,Sector Milagro y Playita,5.688069,-72.929631,estimated
+e-via-rural-31,Sector Morcá,5.718966,-72.904965,estimated
+e-via-rural-32,Sector Morcá,5.720223,-72.899142,estimated
+e-via-rural-33,Sector Morcá,5.717197,-72.893923,estimated
+e-via-rural-34,Sector Morcá,5.717447,-72.893746,estimated
+e-via-rural-35,Sector Morcá,5.719936,-72.898638,estimated
+e-via-rural-36,Sector Morcá,5.719154,-72.904114,estimated
+e-via-rural-37,Sector El Junes,5.658915,-72.934205,estimated
+e-via-rural-38,Sector El Junes,5.653564,-72.934237,estimated
+e-via-rural-39,Sector Enterrada,5.641815,-72.929160,estimated
+e-via-rural-4,Barrio La Gruta,5.858676,-73.026136,estimated
+e-via-rural-40,Sector Lagunita,5.627977,-72.926812,estimated
+e-via-rural-41,Sector El Crucero,5.621696,-72.900487,estimated
+e-via-rural-42,Sector El Crucero,5.619246,-72.893337,estimated
+e-via-rural-43,Sector Las Cintas,5.612466,-72.881194,estimated
+e-via-rural-44,Sector Las Cintas,5.613284,-72.871244,estimated
+e-via-rural-45,Piscicultura,5.604299,-72.866155,estimated
+e-via-rural-46,Sector El Higuerón,5.597159,-72.856267,estimated
+e-via-rural-47,Sector El Higuerón,5.597969,-72.840714,estimated
+e-via-rural-48,Sector Cañas,5.597098,-72.827950,estimated
+e-via-rural-49,Sector Cañas,5.589259,-72.822738,estimated
+e-via-rural-5,Barrio La Gruta,5.858235,-73.029825,estimated
+e-via-rural-50,Sector San Antonio,5.585292,-72.815728,estimated
+e-via-rural-51,Sector San Antonio,5.585923,-72.820049,estimated
+e-via-rural-52,Sector Cañas,5.589963,-72.824004,estimated
+e-via-rural-53,Sector Cañas,5.592536,-72.829391,estimated
+e-via-rural-54,Sector Cañas,5.595380,-72.826541,estimated
+e-via-rural-55,Sector Cañas,5.598557,-72.831096,estimated
+e-via-rural-56,Sector Cañas,5.598580,-72.834925,estimated
+e-via-rural-57,Sector El Higuerón,5.598037,-72.840589,estimated
+e-via-rural-58,Sector El Higuerón,5.598109,-72.846615,estimated
+e-via-rural-59,Sector El Higuerón,5.598747,-72.852680,estimated
+e-via-rural-6,Barrio La Gruta,5.857913,-73.029789,estimated
+e-via-rural-60,Sector El Higuerón,5.596176,-72.858215,estimated
+e-via-rural-61,Sector El Higuerón,5.599231,-72.862640,estimated
+e-via-rural-62,Piscicultura,5.602832,-72.865244,estimated
+e-via-rural-63,Sector Las Cintas,5.613485,-72.870071,estimated
+e-via-rural-64,Sector Las Cintas,5.612459,-72.879995,estimated
+e-via-rural-65,Sector El Crucero,5.618162,-72.892142,estimated
+e-via-rural-66,Sector El Crucero,5.622659,-72.898900,estimated
+e-via-rural-67,Sector Lagunita,5.626114,-72.925924,estimated
+e-via-rural-68,Sector Enterrada,5.639682,-72.929133,estimated
+e-via-rural-69,Sector Enterrada,5.651500,-72.933774,estimated
+e-via-rural-7,Sector Pueblito Boyacense,5.831975,-73.016149,estimated
+e-via-rural-71,Sector El Resbalón,5.675608,-72.931577,estimated
+e-via-rural-72,Sector Milagro y Playita,5.686428,-72.930124,estimated
+e-via-rural-73,Sector Vanegas,5.661307,-72.965458,estimated
+e-via-rural-8,Sector Pueblito Boyacense,5.833743,-73.013347,estimated
+e-via-rural-9,Sector Milagro y Playita,5.688027,-72.923745,estimated
+e-via-santa-rosa-de-viterbo-duitama-1,Vía a Santa Rosa - La Frontera,5.842702,-73.014828,estimated
+e-via-santa-rosa-de-viterbo-duitama-2,Vía a Santa Rosa - La Frontera,5.845167,-73.013808,estimated
+e-via-santa-rosa-de-viterbo-duitama-3,Vía a Santa Rosa - La Frontera,5.842084,-73.015049,estimated
+e-via-santa-rosa-de-viterbo-duitama-cerca-de-carrera-16-1,Vía a Santa Rosa con Carrera 16,5.839354,-73.018123,estimated
+e-via-santa-rosa-de-viterbo-duitama-cerca-de-carrera-16-2,Vía a Santa Rosa con Carrera 16,5.840707,-73.015861,estimated
+e-via-santa-rosa-de-viterbo-duitama-cerca-de-carrera-16-3,Vía a Santa Rosa con Carrera 16,5.840633,-73.016502,estimated
+e-via-santa-rosa-de-viterbo-duitama-cerca-de-carrera-16-4,Vía a Santa Rosa con Carrera 16,5.839023,-73.018666,estimated
+e-via-santa-rosa-de-viterbo-duitama-con-calle-29-1,Vía a Santa Rosa con Calle 29,5.833373,-73.022840,estimated
+e-via-santa-rosa-de-viterbo-duitama-con-calle-29-2,Vía a Santa Rosa con Calle 29,5.833627,-73.022721,estimated
+e-via-santa-rosa-de-viterbo-duitama-con-calle-30-1,Vía a Santa Rosa con Calle 30,5.835303,-73.021199,estimated
+e-via-santa-rosa-de-viterbo-duitama-con-calle-31-1,Vía a Santa Rosa con Calle 31,5.835278,-73.021120,estimated
+e-via-santa-rosa-de-viterbo-duitama-con-calle-31-2,Vía a Santa Rosa con Calle 31,5.835533,-73.021009,estimated
+e-via-santa-rosa-de-viterbo-duitama-con-calle-32-1,Vía a Santa Rosa con Calle 32,5.836667,-73.020299,estimated
+e-via-santa-rosa-de-viterbo-duitama-con-calle-33-1,Vía a Santa Rosa con Calle 33,5.837343,-73.019860,estimated
+e-via-tocogua-1,Vía Tocogua,5.818174,-73.011247,estimated
+e-via-tocogua-2,Vía Tocogua,5.818365,-73.011576,estimated
+e-via-tocogua-cerca-de-carrera-37a-1,Vía Tocogua,5.818098,-73.013881,estimated
+e-via-tocogua-cerca-de-carrera-37a-2,Vía Tocogua,5.818080,-73.014176,estimated
+e-via-tocogua-con-carrera-37a-1,Vía Tocogua con Carrera 37A,5.816728,-73.016264,estimated
+e-via-tocogua-con-carrera-37a-2,Vía Tocogua con Carrera 37A,5.816074,-73.016611,estimated
+e-villa-del-prado-1,Villa del Prado,5.805515,-73.030251,estimated
+e-villa-del-sol-1,Villa del Sol,5.709928,-72.946364,estimated
+e-villa-korina-1,Villa Korina,5.827497,-73.045763,estimated
+e-villas-del-mundial-1,Villas del Mundial,5.815548,-73.035967,estimated
+i-terminal-antiguo-1,Terminal Antiguo,5.826759,-73.031382,inventory
+i-terminal-antiguo-2,Terminal Antiguo,5.826005,-73.030935,inventory
+i-terminal-antiguo-3,Terminal Antiguo,5.826627,-73.030843,inventory
+i-terminal-de-transportes-2,Terminal de Transportes,5.808109,-73.031967,inventory
+i-terminal-de-transportes-de-sogamoso-1,Terminal de Transportes de Sogamoso,5.717968,-72.934104,inventory
+i-terminal-de-transportes-de-sogamoso-2,Terminal de Transportes de Sogamoso,5.717822,-72.934204,inventory
+i-terminal-de-transportes-de-sogamoso-3,Terminal de Transportes de Sogamoso,5.718296,-72.933364,inventory
+i-terminal-de-transportes-de-sogamoso-4,Terminal de Transportes de Sogamoso,5.718177,-72.933221,inventory
+osm-10049440272,Carrera 23 con Calle 2A,5.712101,-72.943548,osm
+osm-12134462895,Puente Pesca,5.712785,-72.929980,osm
+osm-2549748578,Carrera 11 con Calle 24,5.726201,-72.921942,osm
+osm-4804709521,Las Marías,5.744270,-72.914701,osm
+osm-5166661495,Calle 17 con Carrera 17,5.826908,-73.032054,osm
+osm-5166661496,Calle 17 con Carrera 14,5.829218,-73.033309,osm
+osm-5166661506,Calle 18 con Carrera 15,5.828844,-73.032188,osm
+osm-865765874,Calle 20 con Carrera 19A,5.826760,-73.028856,osm
+osm-874902406,Carrera 18 con Calle 10 (Parque de Las Américas),5.823532,-73.037446,osm
+osm-876509401,Carrera 38 con Calle 17,5.810903,-73.023156,osm
+osm-877638585,Calle 15 con Carrera 14,5.828966,-73.035116,osm
+osm-907449434,Carrera 17 con Calle 10 (Parque de Las Américas),5.823994,-73.037724,osm
+osm-966317184,Carrera 9 con Calle 1,5.823835,-73.045407,osm
+osm-9966284270,Hospital Regional,5.811960,-73.030731,osm
