@@ -1,0 +1,51 @@
+name: Temporary street export
+on:
+  push:
+    branches: [release/stable-feed]
+    paths: ['.github/workflows/tmp-export.yml']
+permissions:
+  contents: read
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - env:
+          OVERPASS_URL: ${{ secrets.OVERPASS_URL || vars.OVERPASS_URL || vars.API_OVERPASS }}
+        run: |
+          url="${OVERPASS_URL%/}"; case "$url" in */interpreter) ;; *) url="$url/interpreter";; esac
+          b='5.60,-73.14,5.93,-72.78'
+          printf '[out:json][timeout:170];way["highway"~"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|service|road|track|footway|pedestrian|busway|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link)$"](%s);out geom;' "$b" > q1
+          printf '[out:json][timeout:120];(nwr["place"]["name"](%s);nwr["highway"="bus_stop"](%s);nwr["public_transport"](%s);nwr["name"]["amenity"](%s);nwr["name"]["shop"~"mall|supermarket"](%s);nwr["name"]["leisure"~"stadium|park|sports_centre"](%s);nwr["name"]["landuse"="residential"](%s););out center;' "$b" "$b" "$b" "$b" "$b" "$b" "$b" > q2
+          for i in 1 2; do curl -sS --fail-with-body --retry 2 --max-time 200 --data-urlencode "data@q$i" "$url" -o o$i.json; done
+          python3 - <<'PY'
+          import json,lzma,base64
+          a,b=(json.load(open(f'o{i}.json')) for i in (1,2));assert not a.get('remark');r=[]
+          for e in a['elements']:
+              t=e['tags'];h=t['highway']
+              if h=='footway':continue
+              o=t.get('oneway','');o=-1 if o=='-1' else 1 if o in('yes','1','true') or t.get('junction')=='roundabout' or h=='motorway' else 0
+              g=[[round(p['lat']*1e5),round(p['lon']*1e5)] for p in e['geometry']];d=[g[0]]+[[y[0]-x[0],y[1]-x[1]] for x,y in zip(g,g[1:])]
+              r.append([h,o,t.get('name',''),0,0,[c for p in d for c in p]])
+          s=[[e['type'],e['id'],*[round(e.get('center',e)[k],6) for k in ('lat','lon')],{k:v for k,v in e['tags'].items() if k in('name','ref','highway','place','public_transport','amenity','shop','leisure','landuse')}] for e in b['elements'] if 'lat' in e or 'center' in e]
+          t=base64.b64encode(lzma.compress(json.dumps([r,s],separators=(',',':')).encode(),preset=9)).decode();print('LEN',len(r),len(s),len(t))
+          for i in range(0,len(t),4000):print('B64:'+t[i:i+4000])
+          PY
+  act:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa >/dev/null
+          pip install -q pillow
+          curl -sSL --fail --retry 3 -A Mozilla/5.0 -o a.pdf https://www.intrasog.gov.co/wp-content/uploads/2024/03/RESOLUCION-0541.pdf || curl -sSLk --fail -A Mozilla/5.0 -o a.pdf https://www.intrasog.gov.co/wp-content/uploads/2024/03/RESOLUCION-0541.pdf
+          ls -la a.pdf; pdfinfo a.pdf | head -20
+          pdftoppm -r 250 -gray -png a.pdf p
+          for f in p-*.png; do tesseract $f ${f%.png} -l spa --psm 4 >/dev/null 2>&1; echo "TXT:=== $f"; sed 's/^/TXT:/' ${f%.png}.txt; done
+          python3 - <<'PY'
+          import glob,io,base64
+          from PIL import Image
+          for f in sorted(glob.glob('p-*.png')):
+              im=Image.open(f).convert('L');im.thumbnail((1150,1500));b=io.BytesIO();im.save(b,'WEBP',quality=45);t=base64.b64encode(b.getvalue()).decode();n=f[2:-4]
+              for i in range(0,len(t),4000):print('I64:'+n+':'+t[i:i+4000])
+          PY
